@@ -6,69 +6,117 @@
 <meta name="robots" content="noindex, nofollow">
 <title>정오의 사유 · 지난 호 서가</title>
 <style>
+:root{--bg:#f7f4ee;--surface:#ffffff;--border:#e6dfd8;--tile:#f3efe6;--ink:#141413;--text:#3d3d3a;--muted:#77746c;--accent:#9a4a30;--accent-soft:#f6e7e0;--green:#205c45;--green-soft:#e4efea;--gold-soft:#f7f0df;--gold-ink:#6b4e12;--radius:12px;--serif:'AppleMyungjo','NanumMyeongjo','Noto Serif KR',Georgia,serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#f7f1e4;color:#2b2418;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',serif;line-height:1.8}
-a{color:#8a5a1c}a:hover{color:#5e3b0c}
-.wrap{max-width:1120px;margin:0 auto;padding:20px 16px 56px}
-.masthead{padding:28px 0 10px;border-bottom:2px solid #d9c9a3;margin-bottom:22px}
-.masthead small{color:#8c7a55;letter-spacing:.08em}
-.masthead h1{margin:4px 0 4px;font-size:30px;line-height:1.3}
-.masthead p{margin:0;color:#6d5e41}
-.card{background:#fffaf0;border:1px solid #e3d5b4;border-radius:14px;padding:18px 20px;margin:0 0 14px}
-.meta{font-size:12.5px;color:#8c7a55}
-.foot{margin-top:30px;padding-top:16px;border-top:1px solid #d9c9a3;font-size:12.5px;color:#6d5e41}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;line-height:1.7;word-break:keep-all}
+a{color:var(--green)}a:hover{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:16px 16px 56px;display:flex;flex-direction:column;gap:16px}
+.wrap.reader{max-width:720px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 22px;margin:0}
+.meta{font-size:12.5px;color:var(--muted);font-weight:500}
+.foot{padding-top:14px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border:1px solid var(--border);border-radius:9999px;background:var(--surface);color:var(--ink);font:inherit;font-size:13px;font-weight:600;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--tile);color:var(--ink)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}.btn.dark:hover{background:#000;color:#fff}
+.btn.off{color:#b3aea3;background:var(--tile);cursor:default;pointer-events:none}
 
-.topnav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #d9c9a3}
-.topnav .brand{font-weight:700;font-size:17px;color:#2b2418;text-decoration:none}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:6px 0 10px;border-bottom:1px solid var(--border)}
+.topnav .brand{font-family:var(--serif);font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
 .topnav .links{display:flex;gap:8px}
-.topnav .links a{text-decoration:none;font-size:14px;padding:6px 14px;border:1px solid #d9c9a3;border-radius:999px;background:#fffaf0;color:#5e3b0c}
-.topnav .links a[aria-current=page]{background:#5e4625;color:#fcf8ee;border-color:#5e4625}
-.team-foot{margin-top:30px;padding-top:16px;border-top:1px solid #d9c9a3;font-size:12.5px;color:#6d5e41}
+.topnav .links a{text-decoration:none;font-size:13.5px;font-weight:600;padding:6px 14px;border:1px solid var(--border);border-radius:9999px;background:var(--surface);color:var(--ink)}
+.topnav .links a[aria-current=page]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.team-foot{padding-top:14px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
 .mini-team{display:flex;flex-wrap:wrap;gap:10px 18px;list-style:none;margin:0 0 12px;padding:0}
 .mini-team li{display:flex;align-items:center;gap:8px}
-.av{width:36px;height:36px;border-radius:50%;object-fit:cover;background:#e3d5b4;border:2px solid #fffaf0;box-shadow:0 0 0 1px #d9c9a3;display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:#5e4625;flex:none}
+.av{width:36px;height:36px;border-radius:50%;object-fit:cover;background:var(--tile);border:2px solid var(--surface);box-shadow:0 0 0 1px var(--border);display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);flex:none}
 .av.lg{width:84px;height:84px;font-size:30px}
 .team-foot p{margin:4px 0}
 
-.featured{display:grid;grid-template-columns:180px 1fr;gap:20px;align-items:center}
-.featured h2{margin:4px 0;font-size:24px;line-height:1.35}
-.tools{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 14px;align-items:center}
-.tools input,.tools select,.tools button{font:inherit;font-size:14px;padding:8px 12px;border:1px solid #d9c9a3;border-radius:999px;background:#fffaf0;color:#2b2418}
-.tools input{flex:1;min-width:180px}
-.tools button[aria-pressed=true]{background:#5e4625;color:#fcf8ee;border-color:#5e4625}
-.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 16px}
-.book{display:block;text-decoration:none;color:inherit}
-.cover{position:relative;aspect-ratio:2/3;border-radius:3px 8px 8px 3px;background:var(--bg);color:var(--text);overflow:hidden;box-shadow:-4px 0 0 rgba(0,0,0,.18) inset,0 6px 14px rgba(60,40,10,.28);display:flex;flex-direction:column;transition:transform .15s}
-.book:hover .cover{transform:translateY(-4px)}
-.cover .art{flex:1;background:var(--bg) center/cover no-repeat;border-bottom:3px solid var(--accent)}
-.cover .no{position:absolute;top:8px;left:12px;font-size:11px;color:var(--accent);text-shadow:0 1px 2px rgba(0,0,0,.5)}
-.cover .band{background:var(--paper);color:var(--ink);padding:8px 10px 9px;min-height:30%}
-.cover .band b{display:block;font-size:12.5px;line-height:1.35;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
-.cover .band i{font-style:normal;font-size:10.5px;opacity:.7}
-.shelf.spines{display:flex;flex-wrap:wrap;gap:4px;align-items:flex-end;padding:14px 10px 0;border-bottom:10px solid #8a6a3a}
-.shelf.spines .book{width:44px}
-.shelf.spines .cover{aspect-ratio:auto;height:210px;writing-mode:vertical-rl;border-radius:3px;padding:10px 0;align-items:center}
-.shelf.spines .art,.shelf.spines .no{display:none}
-.shelf.spines .band{background:transparent;color:var(--text);min-height:0;padding:0}
-.shelf.spines .band b{-webkit-line-clamp:unset;font-size:13px;max-height:190px}
-.shelf.spines .band i{display:none}
-.empty{display:none;color:#8c7a55;padding:20px 0}
-@media (max-width:640px){.featured{grid-template-columns:110px 1fr;gap:12px}.featured h2{font-size:19px}.masthead h1{font-size:24px}.shelf{grid-template-columns:repeat(2,1fr)}}
+.banner{display:flex;flex-direction:column;gap:6px;padding:18px 22px}
+.banner h1{margin:0;font-family:var(--serif);font-size:24px;letter-spacing:-.02em;color:var(--ink)}.banner p{margin:0;font-size:13px;color:var(--muted)}
+.feature{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);overflow:hidden;border:1px solid var(--border);border-radius:16px;background:var(--surface)}
+.feature-cover{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:240px;padding:16px;overflow:hidden;color:var(--text-c);background:linear-gradient(145deg,var(--bg-c) 0%,#151515 140%);text-decoration:none}
+.feature-cover>img,.feature-shade,.feature-motif{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.feature-cover>img{object-fit:cover;opacity:.6}
+.feature-motif{inset:18% 14%;width:auto;height:auto;opacity:.4}.feature-motif svg{width:100%;height:100%}
+.feature-shade{background:linear-gradient(to top,rgba(40,24,8,.78),rgba(60,38,14,.28) 55%,rgba(30,20,8,.38))}
+.feature-top{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:#fff8e6}
+.feature-badge{padding:3px 10px;border:1px solid rgba(255,236,190,.45);border-radius:9999px;background:rgba(255,236,190,.22);font-weight:700}
+.feature-body{display:flex;flex-direction:column;gap:10px;min-width:0;padding:20px 22px}
+.feature-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:12.5px;color:var(--muted)}
+.dom-pill{padding:2px 9px;border-radius:6px;background:var(--bg-c);color:var(--text-c);font-weight:700}
+.feature-title{margin:0;font-family:var(--serif);font-size:22px;line-height:1.35;letter-spacing:-.02em;color:var(--ink)}
+.feature-sub{font-size:15px;line-height:1.6;color:var(--text)}
+.credits{padding-top:10px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{padding:2px 9px;border-radius:9999px;background:var(--tile);color:var(--text);font-size:12px;font-weight:600}
+.feature-actions{display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}
+.shelf-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.shelf-title{margin:0;display:flex;align-items:center;gap:8px;font-family:var(--serif);font-size:17px;color:var(--ink)}
+.count{padding:1px 9px;border:1px solid var(--border);border-radius:9999px;background:var(--surface);color:var(--muted);font:700 12px/1.6 inherit}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools input{flex:1 1 200px;min-width:0;min-height:38px;padding:0 12px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit;font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 11px;border:1px solid var(--border);border-radius:9999px;background:var(--surface);color:var(--text);font:inherit;font-size:12.5px;font-weight:600;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--bg-c)}
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.book{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-width:0;aspect-ratio:3/4;overflow:hidden;border:1px solid rgba(0,0,0,.16);border-radius:3px 12px 12px 3px;background:var(--bg-c);color:var(--text-c);text-decoration:none;transition:transform .26s cubic-bezier(.22,1,.36,1),box-shadow .26s ease}
+.book:hover,.book:focus-visible,.book.picked{transform:translateY(-5px) rotate(-.5deg);box-shadow:0 16px 28px -12px rgba(28,22,16,.28);color:var(--text-c)}
+.book.picked{outline:2px solid var(--accent-c);outline-offset:2px}
+.crease{position:absolute;inset:0 auto 0 0;z-index:2;width:16px;background:linear-gradient(90deg,rgba(0,0,0,.16) 0,rgba(255,255,255,.28) 4px,rgba(0,0,0,.08) 7px,rgba(255,255,255,.14) 10px,transparent 16px);pointer-events:none}
+.pages{position:absolute;inset:6px 0 6px auto;z-index:2;width:6px;border-radius:0 3px 3px 0;background:repeating-linear-gradient(90deg,#f5f0e6 0,#f5f0e6 1px,#dfd7c8 1px,#dfd7c8 2px);opacity:.8;pointer-events:none}
+.book-top,.book-frame,.book-text,.obi{position:relative;z-index:1}
+.book-top{display:flex;align-items:center;gap:6px;padding:12px 22px 0 24px;font-size:11.5px;opacity:.88}
+.book-no{font-family:var(--mono);font-weight:700;letter-spacing:.06em}
+.book-frame{display:flex;align-items:center;justify-content:center;flex:0 1 38%;min-height:64px;margin:8px 16px 0 24px;overflow:hidden;border:1px solid rgba(255,255,255,.22);border-radius:6px;background:rgba(0,0,0,.22)}
+.book-frame img{display:block;width:100%;height:100%;object-fit:contain}.book-frame svg{width:86%;height:86%;opacity:.5}
+.book-text{display:flex;flex-direction:column;gap:4px;min-width:0;padding:8px 18px 6px 24px}
+.book-title,.book-sub{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+.book-title{-webkit-line-clamp:3;font-size:15px;font-weight:700;line-height:1.38;overflow-wrap:anywhere}
+.book-sub{-webkit-line-clamp:2;font-size:11.5px;line-height:1.45;opacity:.76}
+.obi{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:9px 18px 9px 24px;border-top:2px solid var(--accent-c);background:var(--paper-c);color:var(--ink-c);font-size:12px;font-weight:700}
+.obi span:last-child{flex:0 0 auto;opacity:.7}
+.spine-view{display:none;flex-direction:column;gap:14px}.spines-on .spine-view{display:flex}.spines-on .book-grid{display:none}
+.spine-row{display:flex;align-items:flex-end;gap:8px;padding:22px 6px 0;overflow-x:auto;border:1px solid var(--border);border-bottom:8px solid #a98458;border-radius:14px 14px 4px 4px;background:var(--surface)}
+.spine{display:flex;flex:0 0 44px;flex-direction:column;align-items:center;justify-content:space-between;width:44px;height:200px;padding:10px 0;border:1px solid rgba(0,0,0,.22);border-radius:6px 6px 2px 2px;background:var(--bg-c);box-shadow:inset 3px 0 0 rgba(255,255,255,.12),0 2px 5px rgba(28,22,16,.22);color:var(--text-c);cursor:pointer;font:inherit;transition:transform .22s cubic-bezier(.22,1,.36,1)}
+.spine:hover,.spine.sel{transform:translateY(-14px)}.spine.sel{outline:2px solid var(--accent-c);outline-offset:1px}
+.spine-no{font-size:11px;opacity:.8}
+.spine-title{font-family:var(--serif);flex:1 1 auto;min-height:0;margin:8px 0;overflow:hidden;font-size:12px;font-weight:700;text-align:left;text-overflow:ellipsis;white-space:nowrap;writing-mode:vertical-rl}
+.spine-preview{display:none;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:18px;padding:16px;border:1px solid var(--border);border-radius:14px;background:var(--surface)}
+.spine-preview.show{display:grid}
+.spine-preview .book{aspect-ratio:3/4}
+.spine-detail{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0}
+.spine-detail h3{margin:0;font-family:var(--serif);font-size:19px;line-height:1.4;color:var(--ink)}.spine-detail p{margin:0;font-size:13.5px;line-height:1.65}
+.spine-detail .kicker{font-size:12px;color:var(--muted)}.spine-detail .btn{margin-top:auto}
+.empty{display:none;padding:28px 18px;text-align:center;color:var(--muted)}
+@media (max-width:720px){.feature{grid-template-columns:1fr}.feature-cover{min-height:200px}.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.spine-preview{grid-template-columns:1fr}.spine-preview .book{max-width:220px}.banner h1{font-size:21px}.feature-title{font-size:20px}}
+@media (prefers-reduced-motion:reduce){.book,.spine{transition:none}.book:hover,.book:focus-visible,.book.picked{transform:none}}
 </style>
 </head>
 <body>
-<div class="wrap"><nav class="topnav" aria-label="사이트"><a class="brand" href="./index.html">☀️ 정오의 사유</a><span class="links"><a href="./index.html" aria-current="page">📖 서가</a><a href="./about.html">✨ 소개</a></span></nav><header class="masthead"><small>MOA NOON THOUGHT</small><h1>🌿 정오의 사유 · 지난 호 서가</h1><p>바쁜 하루 한가운데, 5분의 사유 서재. 지난 호를 책장에서 골라 읽어 보세요.</p></header><section class="card featured"><a class="book" href="issues/2026-12-20.html" data-domain="science-astronomy-bio" data-search="자연은 왜 같은 모양을 반복할까 손전등의 빛이 4분의 1로 옅어지는 이유와 해바라기가 137.5도를 고른 이유 천체·생물·과학사 역제곱법칙 황금각137.5도 자연의패턴 과학적설명 2026-12-20" title="자연은 왜 같은 모양을 반복할까"><div class="cover" style="--bg:#213a37;--accent:#d8b473;--paper:#f5f1e8;--ink:#1d2d2a;--text:#f6f2ea"><span class="no">제2호</span><div class="art" style="background-image:url('assets/2026-12-20/img_1.jpg')"></div><div class="band"><b>자연은 왜 같은 모양을 반복할까</b><i>2026-12-20 · 천체·생물·과학사</i></div></div></a><div><div class="meta">최신 호 · 제2호 · 2026-12-20 · 약 5분 · 천체·생물·과학사</div><h2>자연은 왜 같은 모양을 반복할까</h2><div>손전등의 빛이 4분의 1로 옅어지는 이유와 해바라기가 137.5도를 고른 이유</div><p><a href="issues/2026-12-20.html">읽으러 가기 →</a></p></div></section><div class="tools"><input id="q" type="search" placeholder="제목·태그 검색" aria-label="검색"><select id="dom" aria-label="분야"><option value="">전체 분야</option><option value="philosophy-psychology">철학·심리</option><option value="art-architecture">미술·건축</option><option value="history-law-society">역사·법·사회</option><option value="music-acoustics">음악·청각</option><option value="science-astronomy-bio">천체·생물·과학사</option><option value="tech-humanities">기술×인문</option><option value="literature-myth-pure">문학·신화</option></select><button type="button" data-view="covers" aria-pressed="true">표지</button><button type="button" data-view="spines" aria-pressed="false">책등</button></div><div class="shelf" id="shelf"><a class="book" href="issues/2026-12-20.html" data-domain="science-astronomy-bio" data-search="자연은 왜 같은 모양을 반복할까 손전등의 빛이 4분의 1로 옅어지는 이유와 해바라기가 137.5도를 고른 이유 천체·생물·과학사 역제곱법칙 황금각137.5도 자연의패턴 과학적설명 2026-12-20" title="자연은 왜 같은 모양을 반복할까"><div class="cover" style="--bg:#213a37;--accent:#d8b473;--paper:#f5f1e8;--ink:#1d2d2a;--text:#f6f2ea"><span class="no">제2호</span><div class="art" style="background-image:url('assets/2026-12-20/img_1.jpg')"></div><div class="band"><b>자연은 왜 같은 모양을 반복할까</b><i>2026-12-20 · 천체·생물·과학사</i></div></div></a><a class="book" href="issues/2026-12-19.html" data-domain="tech-humanities" data-search="누구의 저녁이 먼저 가벼워지는가 구텐베르크의 성서와 하이든의 촛불, 존 롤스의 베일로 읽는 ai 구독의 가격표 기술×인문 ai구독격차 인쇄술역사 하이든고별교향곡 존롤스정의론 2026-12-19" title="누구의 저녁이 먼저 가벼워지는가"><div class="cover" style="--bg:#5a3228;--accent:#e3a87d;--paper:#f7f1e7;--ink:#2c1e1a;--text:#fbf6ef"><span class="no">제1호</span><div class="art" style="background-image:url('assets/2026-12-19/img_menzel.jpg')"></div><div class="band"><b>누구의 저녁이 먼저 가벼워지는가</b><i>2026-12-19 · 기술×인문</i></div></div></a></div><div class="empty" id="empty">검색 결과가 없습니다.</div><footer class="foot">📅 요일별 결: 월 철학·심리 · 화 미술·건축 · 수 역사·법·사회 · 목 음악·청각 · 금 천체·생물·과학사 · 토 기술×인문 · 일 문학·신화·순수 사유</footer><footer class="team-foot"><ul class="mini-team"><li><img class="av" src="./assets/avatars/jiwoong.jpg" alt="지웅" loading="lazy"><span>지웅 편집장</span></li><li><img class="av" src="./assets/avatars/narae.jpg" alt="나래" loading="lazy"><span>🦄 나래 큐레이터</span></li><li><img class="av" src="./assets/avatars/jieum.jpg" alt="지음" loading="lazy"><span>🐸 지음 필진</span></li><li><img class="av" src="./assets/avatars/maru.jpg" alt="마루" loading="lazy"><span>🐯 마루 감수</span></li></ul><p>© 2026 정오의 사유 (발행인 지웅). 본 사이트의 기획·편집 및 자체 도판은 발행인이 제작·편집했으며(AI 편집진 협업), 링크 공유와 출처 표기 인용은 자유로우나 무단 전재·상업적 이용은 금합니다.</p><p>인용 사진·명화·지식고 발췌는 Wikimedia Commons(CC BY-SA), 메트로폴리탄 미술관(CC0), NASA 등 각 원저작자 및 라이선스 조건을 따릅니다.</p></footer></div>
+<div class="wrap"><nav class="topnav" aria-label="사이트"><a class="brand" href="./index.html">☀️ 정오의 사유</a><span class="links"><a href="./index.html" aria-current="page">📖 서가</a><a href="./about.html">✨ 소개</a></span></nav><header class="card banner"><h1>🌿 정오의 사유 · 지난 호 서가</h1><p>바쁜 하루 한가운데, 5분의 사유 서재. 지난 호를 책장에서 골라 읽어 보세요.</p></header><section class="feature" style="--bg-c:#213a37;--accent-c:#d8b473;--paper-c:#f5f1e8;--ink-c:#1d2d2a;--text-c:#f6f2ea"><a class="feature-cover" href="issues/2026-12-20.html" aria-label="자연은 왜 같은 모양을 반복할까"><img src="assets/2026-12-20/img_1.jpg" alt="" loading="lazy"><span class="feature-shade"></span><div class="feature-top"><span class="feature-badge">✨ 오늘의 사유 · 제2호</span><span class="feature-badge">2026-12-20</span></div></a><div class="feature-body"><div class="feature-meta"><span class="dom-pill">천체·생물·과학사</span><span>약 5분</span></div><div class="credits">📚 자료·원문 검증 🦄 나래 · ✍️ 에세이 집필 🐸 지음</div><h2 class="feature-title">자연은 왜 같은 모양을 반복할까</h2><div class="feature-sub">손전등의 빛이 4분의 1로 옅어지는 이유와 해바라기가 137.5도를 고른 이유</div><div class="tags"><span class="tag">역제곱법칙</span><span class="tag">황금각137.5도</span><span class="tag">자연의패턴</span><span class="tag">과학적설명</span></div><div class="feature-actions"><a class="btn dark" href="issues/2026-12-20.html">📖 오늘 글 읽기</a></div></div></section><section class="shelf-head"><h2 class="shelf-title">📚 지난 호 서가 <span class="count" id="count">2</span></h2><div class="tools"><button type="button" class="btn" id="random">🎲 한 권 뽑기</button><button type="button" class="btn" data-view="covers" aria-pressed="true">📖 표지</button><button type="button" class="btn" data-view="spines" aria-pressed="false">📚 책등</button></div></section><div class="tools"><input id="q" type="search" placeholder="제목·태그 검색" aria-label="검색"></div><div class="chips" role="group" aria-label="분야"><button type="button" class="chip" data-dom="" aria-pressed="true">전체</button><button type="button" class="chip" data-dom="philosophy-psychology" aria-pressed="false" style="--bg-c:#5e4625;--accent-c:#f0cf85;--paper-c:#f8f4ea;--ink-c:#2e2414;--text-c:#fcf8ee"><i></i>철학·심리</button><button type="button" class="chip" data-dom="art-architecture" aria-pressed="false" style="--bg-c:#2c3d59;--accent-c:#d9b57c;--paper-c:#f4f1ea;--ink-c:#1e2736;--text-c:#f4f6fa"><i></i>미술·건축</button><button type="button" class="chip" data-dom="history-law-society" aria-pressed="false" style="--bg-c:#3f4739;--accent-c:#cfb98a;--paper-c:#f4f2eb;--ink-c:#252a22;--text-c:#f5f4ee"><i></i>역사·법·사회</button><button type="button" class="chip" data-dom="music-acoustics" aria-pressed="false" style="--bg-c:#4f3548;--accent-c:#e2b79e;--paper-c:#f7f1f3;--ink-c:#2b1e28;--text-c:#faf3f7"><i></i>음악·청각</button><button type="button" class="chip" data-dom="science-astronomy-bio" aria-pressed="false" style="--bg-c:#213a37;--accent-c:#d8b473;--paper-c:#f5f1e8;--ink-c:#1d2d2a;--text-c:#f6f2ea"><i></i>천체·생물·과학사</button><button type="button" class="chip" data-dom="tech-humanities" aria-pressed="false" style="--bg-c:#5a3228;--accent-c:#e3a87d;--paper-c:#f7f1e7;--ink-c:#2c1e1a;--text-c:#fbf6ef"><i></i>기술×인문</button><button type="button" class="chip" data-dom="literature-myth-pure" aria-pressed="false" style="--bg-c:#3a3358;--accent-c:#d2c3ee;--paper-c:#f4f1f8;--ink-c:#25203a;--text-c:#f6f3fb"><i></i>문학·신화</button></div><div class="book-grid" id="shelf"><a class="book" href="issues/2026-12-20.html" data-domain="science-astronomy-bio" data-search="자연은 왜 같은 모양을 반복할까 손전등의 빛이 4분의 1로 옅어지는 이유와 해바라기가 137.5도를 고른 이유 천체·생물·과학사 역제곱법칙 황금각137.5도 자연의패턴 과학적설명 2026-12-20" title="자연은 왜 같은 모양을 반복할까" style="--bg-c:#213a37;--accent-c:#d8b473;--paper-c:#f5f1e8;--ink-c:#1d2d2a;--text-c:#f6f2ea"><span class="crease" aria-hidden="true"></span><span class="pages" aria-hidden="true"></span><div class="book-top"><span class="book-no">제2호</span><span>2026-12-20</span></div><div class="book-frame"><img src="assets/2026-12-20/img_1.jpg" alt="" loading="lazy"></div><div class="book-text"><span class="book-title">자연은 왜 같은 모양을 반복할까</span><span class="book-sub">손전등의 빛이 4분의 1로 옅어지는 이유와 해바라기가 137.5도를 고른 이유</span></div><div class="obi"><span>천체·생물·과학사</span><span>약 5분</span></div></a><a class="book" href="issues/2026-12-19.html" data-domain="tech-humanities" data-search="누구의 저녁이 먼저 가벼워지는가 구텐베르크의 성서와 하이든의 촛불, 존 롤스의 베일로 읽는 ai 구독의 가격표 기술×인문 ai구독격차 인쇄술역사 하이든고별교향곡 존롤스정의론 2026-12-19" title="누구의 저녁이 먼저 가벼워지는가" style="--bg-c:#5a3228;--accent-c:#e3a87d;--paper-c:#f7f1e7;--ink-c:#2c1e1a;--text-c:#fbf6ef"><span class="crease" aria-hidden="true"></span><span class="pages" aria-hidden="true"></span><div class="book-top"><span class="book-no">제1호</span><span>2026-12-19</span></div><div class="book-frame"><img src="assets/2026-12-19/img_menzel.jpg" alt="" loading="lazy"></div><div class="book-text"><span class="book-title">누구의 저녁이 먼저 가벼워지는가</span><span class="book-sub">구텐베르크의 성서와 하이든의 촛불, 존 롤스의 베일로 읽는 AI 구독의 가격표</span></div><div class="obi"><span>기술×인문</span><span>약 5분</span></div></a></div><div class="spine-view"><div class="spine-row"><button type="button" class="spine" data-date="2026-12-20" data-domain="science-astronomy-bio" data-search="자연은 왜 같은 모양을 반복할까 손전등의 빛이 4분의 1로 옅어지는 이유와 해바라기가 137.5도를 고른 이유 천체·생물·과학사 역제곱법칙 황금각137.5도 자연의패턴 과학적설명 2026-12-20" title="자연은 왜 같은 모양을 반복할까" style="--bg-c:#213a37;--accent-c:#d8b473;--paper-c:#f5f1e8;--ink-c:#1d2d2a;--text-c:#f6f2ea"><span class="spine-no">2</span><span class="spine-title">자연은 왜 같은 모양을 반복할까</span><span aria-hidden="true">📖</span></button><button type="button" class="spine" data-date="2026-12-19" data-domain="tech-humanities" data-search="누구의 저녁이 먼저 가벼워지는가 구텐베르크의 성서와 하이든의 촛불, 존 롤스의 베일로 읽는 ai 구독의 가격표 기술×인문 ai구독격차 인쇄술역사 하이든고별교향곡 존롤스정의론 2026-12-19" title="누구의 저녁이 먼저 가벼워지는가" style="--bg-c:#5a3228;--accent-c:#e3a87d;--paper-c:#f7f1e7;--ink-c:#2c1e1a;--text-c:#fbf6ef"><span class="spine-no">1</span><span class="spine-title">누구의 저녁이 먼저 가벼워지는가</span><span aria-hidden="true">📖</span></button></div><div class="spine-preview" data-for="2026-12-20"><a class="book" href="issues/2026-12-20.html" data-domain="science-astronomy-bio" data-search="자연은 왜 같은 모양을 반복할까 손전등의 빛이 4분의 1로 옅어지는 이유와 해바라기가 137.5도를 고른 이유 천체·생물·과학사 역제곱법칙 황금각137.5도 자연의패턴 과학적설명 2026-12-20" title="자연은 왜 같은 모양을 반복할까" style="--bg-c:#213a37;--accent-c:#d8b473;--paper-c:#f5f1e8;--ink-c:#1d2d2a;--text-c:#f6f2ea"><span class="crease" aria-hidden="true"></span><span class="pages" aria-hidden="true"></span><div class="book-top"><span class="book-no">제2호</span><span>2026-12-20</span></div><div class="book-frame"><img src="assets/2026-12-20/img_1.jpg" alt="" loading="lazy"></div><div class="book-text"><span class="book-title">자연은 왜 같은 모양을 반복할까</span><span class="book-sub">손전등의 빛이 4분의 1로 옅어지는 이유와 해바라기가 137.5도를 고른 이유</span></div><div class="obi"><span>천체·생물·과학사</span><span>약 5분</span></div></a><div class="spine-detail"><span class="kicker">제2호 · 2026-12-20 · 천체·생물·과학사</span><h3>자연은 왜 같은 모양을 반복할까</h3><p>손전등의 빛이 4분의 1로 옅어지는 이유와 해바라기가 137.5도를 고른 이유</p><a class="btn dark" href="issues/2026-12-20.html">📖 이 호 펼치기</a></div></div><div class="spine-preview" data-for="2026-12-19"><a class="book" href="issues/2026-12-19.html" data-domain="tech-humanities" data-search="누구의 저녁이 먼저 가벼워지는가 구텐베르크의 성서와 하이든의 촛불, 존 롤스의 베일로 읽는 ai 구독의 가격표 기술×인문 ai구독격차 인쇄술역사 하이든고별교향곡 존롤스정의론 2026-12-19" title="누구의 저녁이 먼저 가벼워지는가" style="--bg-c:#5a3228;--accent-c:#e3a87d;--paper-c:#f7f1e7;--ink-c:#2c1e1a;--text-c:#fbf6ef"><span class="crease" aria-hidden="true"></span><span class="pages" aria-hidden="true"></span><div class="book-top"><span class="book-no">제1호</span><span>2026-12-19</span></div><div class="book-frame"><img src="assets/2026-12-19/img_menzel.jpg" alt="" loading="lazy"></div><div class="book-text"><span class="book-title">누구의 저녁이 먼저 가벼워지는가</span><span class="book-sub">구텐베르크의 성서와 하이든의 촛불, 존 롤스의 베일로 읽는 AI 구독의 가격표</span></div><div class="obi"><span>기술×인문</span><span>약 5분</span></div></a><div class="spine-detail"><span class="kicker">제1호 · 2026-12-19 · 기술×인문</span><h3>누구의 저녁이 먼저 가벼워지는가</h3><p>구텐베르크의 성서와 하이든의 촛불, 존 롤스의 베일로 읽는 AI 구독의 가격표</p><a class="btn dark" href="issues/2026-12-19.html">📖 이 호 펼치기</a></div></div></div><div class="card empty" id="empty">검색 결과가 없습니다.</div><footer class="foot">📅 요일별 결: 🧠 월 철학·심리 | 🎨 화 미술·건축 | 🏛️ 수 역사·법·사회 | 🎵 목 음악·청각 | 🔭 금 천체·생물·과학사 | ⚙️ 토 기술×인문 | 📖 일 문학·신화·사유</footer><footer class="team-foot"><ul class="mini-team"><li><img class="av" src="./assets/avatars/jiwoong.jpg" alt="지웅" loading="lazy"><span>지웅 편집장</span></li><li><img class="av" src="./assets/avatars/narae.jpg" alt="나래" loading="lazy"><span>🦄 나래 큐레이터</span></li><li><img class="av" src="./assets/avatars/jieum.jpg" alt="지음" loading="lazy"><span>🐸 지음 필진</span></li><li><img class="av" src="./assets/avatars/maru.jpg" alt="마루" loading="lazy"><span>🐯 마루 감수</span></li></ul><p>© 2026 정오의 사유 (발행인 지웅). 본 사이트의 기획·편집 및 자체 도판은 발행인이 제작·편집했으며(AI 편집진 협업), 링크 공유와 출처 표기 인용은 자유로우나 무단 전재·상업적 이용은 금합니다.</p><p>인용 사진·명화·지식고 발췌는 Wikimedia Commons(CC BY-SA), 메트로폴리탄 미술관(CC0), NASA 등 각 원저작자 및 라이선스 조건을 따릅니다.</p></footer></div>
 <script>
 (function(){
-var q=document.getElementById('q'),d=document.getElementById('dom'),s=document.getElementById('shelf'),e=document.getElementById('empty');
-var books=[].slice.call(s.querySelectorAll('.book'));
-function f(){var t=q.value.trim().toLowerCase(),k=d.value,n=0;
-books.forEach(function(b){var ok=(!k||b.dataset.domain===k)&&(!t||b.dataset.search.indexOf(t)>-1);b.style.display=ok?'':'none';if(ok)n++;});
-e.style.display=n?'none':'block';}
-q.addEventListener('input',f);d.addEventListener('change',f);
+var root=document.documentElement,q=document.getElementById('q'),s=document.getElementById('shelf'),e=document.getElementById('empty'),cnt=document.getElementById('count');
+var books=[].slice.call(s.querySelectorAll('.book')),spines=[].slice.call(document.querySelectorAll('.spine')),dom='';
+var previews=[].slice.call(document.querySelectorAll('.spine-preview'));
+function f(){var t=q.value.trim().toLowerCase(),n=0;
+books.forEach(function(b){var ok=(!dom||b.dataset.domain===dom)&&(!t||b.dataset.search.indexOf(t)>-1);b.style.display=ok?'':'none';if(ok)n++;});
+spines.forEach(function(b){b.style.display=((!dom||b.dataset.domain===dom)&&(!t||b.dataset.search.indexOf(t)>-1))?'':'none';});
+e.style.display=n?'none':'block';if(cnt)cnt.textContent=n;}
+q.addEventListener('input',f);
+[].forEach.call(document.querySelectorAll('[data-dom]'),function(c){c.addEventListener('click',function(){dom=c.dataset.dom;
+[].forEach.call(document.querySelectorAll('[data-dom]'),function(x){x.setAttribute('aria-pressed',x===c?'true':'false');});f();});});
 [].forEach.call(document.querySelectorAll('[data-view]'),function(b){b.addEventListener('click',function(){
-s.classList.toggle('spines',b.dataset.view==='spines');
+document.body.classList.toggle('spines-on',b.dataset.view==='spines');
 [].forEach.call(document.querySelectorAll('[data-view]'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});});});
+spines.forEach(function(b){b.addEventListener('click',function(){
+spines.forEach(function(x){x.classList.toggle('sel',x===b);});
+previews.forEach(function(p){p.classList.toggle('show',p.dataset.for===b.dataset.date);});});});
+var r=document.getElementById('random');
+if(r)r.addEventListener('click',function(){var pool=books.filter(function(b){return b.style.display!=='none';});if(!pool.length)pool=books;
+if(!pool.length)return;var pick=pool[Math.floor(Math.random()*pool.length)];books.forEach(function(b){b.classList.toggle('picked',b===pick);});
+setTimeout(function(){window.location.href=pick.getAttribute('href');},350);});
 })();
 </script>
 </body>
