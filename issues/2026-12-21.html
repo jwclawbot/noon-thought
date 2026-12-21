@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>순위가 삶을 설명할 때 · 정오의 사유 제3호</title>
+<style>
+:root{--bg:#f7f4ee;--surface:#ffffff;--border:#e6dfd8;--tile:#f3efe6;--ink:#141413;--text:#3d3d3a;--muted:#77746c;--accent:#9a4a30;--accent-soft:#f6e7e0;--green:#205c45;--green-soft:#e4efea;--gold-soft:#f7f0df;--gold-ink:#6b4e12;--radius:12px;--serif:'AppleMyungjo','NanumMyeongjo','Noto Serif KR',Georgia,serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;line-height:1.7;word-break:keep-all}
+a{color:var(--green)}a:hover{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:16px 16px 56px;display:flex;flex-direction:column;gap:16px}
+.wrap.reader{max-width:720px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 22px;margin:0}
+.meta{font-size:12.5px;color:var(--muted);font-weight:500}
+.foot{padding-top:14px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border:1px solid var(--border);border-radius:9999px;background:var(--surface);color:var(--ink);font:inherit;font-size:13px;font-weight:600;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--tile);color:var(--ink)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}.btn.dark:hover{background:#000;color:#fff}
+.btn.off{color:#b3aea3;background:var(--tile);cursor:default;pointer-events:none}
+
+.topnav{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:6px 0 10px;border-bottom:1px solid var(--border)}
+@media (min-width:640px){.topnav{flex-direction:row;align-items:center;justify-content:space-between}}
+.topnav .brand{font-family:var(--serif);font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.topnav .links{display:flex;gap:8px;flex-wrap:nowrap}
+.topnav .links a{text-decoration:none;font-size:13.5px;font-weight:600;padding:6px 14px;border:1px solid var(--border);border-radius:9999px;background:var(--surface);color:var(--ink)}
+.topnav .links a[aria-current=page]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.team-foot{padding-top:14px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+.mini-team{display:flex;flex-wrap:wrap;gap:10px 18px;list-style:none;margin:0 0 12px;padding:0}
+.mini-team li{display:flex;align-items:center;gap:8px}
+.av{width:36px;height:36px;border-radius:50%;object-fit:cover;background:var(--tile);border:2px solid var(--surface);box-shadow:0 0 0 1px var(--border);display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);flex:none}
+.av.lg{width:84px;height:84px;font-size:30px}
+.team-foot p{margin:4px 0}
+
+.reader-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.reader-nav .pair{display:flex;gap:8px;flex-wrap:wrap}
+.header-card{display:flex;flex-direction:column;gap:12px}
+.header-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.meta-line{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:12.5px;color:var(--muted);font-weight:500}
+.source-badge{display:inline-flex;gap:6px;padding:4px 10px;border-radius:9999px;background:var(--green-soft);color:var(--green);font-size:12px;font-weight:700}
+.issue-no{padding:2px 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:700}
+.title{margin:0;font-family:var(--serif);font-size:26px;line-height:1.32;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.subtitle{font-size:15.5px;line-height:1.6;color:var(--text)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{padding:2px 9px;border-radius:9999px;background:var(--tile);color:var(--text);font-size:12px;font-weight:700}
+.credits{padding-top:10px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+.credit-fallback{display:inline-flex;padding:2px 9px;border-radius:9999px;background:var(--gold-soft);color:var(--gold-ink);font-weight:700}
+.hero-card,.image-card{margin:0;padding:0;overflow:hidden;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)}
+.hero-media,.image-card-media{display:flex;justify-content:center;align-items:center;background:var(--tile);overflow:hidden}
+.hero-media img,.image-card-media img{display:block;width:auto;max-width:100%;height:auto;max-height:520px;object-fit:contain;margin:0 auto}
+.hero-caption{display:flex;flex-direction:column;gap:4px;padding:13px 16px;font-size:13px;line-height:1.55;color:var(--text)}
+.hero-caption strong{font-family:var(--serif);font-size:15px;color:var(--ink)}
+.credit-link{align-self:flex-start;color:var(--green);font-size:12px;font-weight:600;text-decoration:none}.credit-link:hover{text-decoration:underline}
+.article{display:flex;flex-direction:column;gap:16px}
+.paragraph-card{display:flex;flex-direction:column;gap:12px}
+.sec-heading{font-family:var(--serif);margin:0;font-size:18px;line-height:1.4;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.prose{margin:0;font-size:15.5px;line-height:1.85;color:var(--text);overflow-wrap:anywhere;white-space:pre-line}
+.quote{margin:2px 0 0;border-left:3px solid var(--accent);background:var(--tile);border-radius:0 8px 8px 0;padding:10px 14px;font-size:14px;line-height:1.7;color:var(--ink)}
+.image-card-media{padding:12px}.image-card-media img{max-height:360px;border-radius:8px}
+.image-card-media a{display:block;max-width:100%;min-width:0;cursor:zoom-in}
+.image-card.is-wide{display:flex;flex-direction:column}
+.image-card.is-wide .image-card-media a,.image-card.is-wide .image-card-media img{width:100%}
+.image-card.is-wide .image-card-media img{max-height:none}
+.image-card-body{display:flex;flex-direction:column;gap:6px;padding:14px 16px}
+.image-label{align-self:flex-start;padding:2px 8px;border-radius:6px;background:var(--tile);color:var(--muted);font-size:11.5px;font-weight:700}
+.image-card-title{font-family:var(--serif);margin:0;font-size:16px;line-height:1.4;color:var(--ink)}
+.image-card-caption{margin:0;font-size:13.5px;line-height:1.6}
+.image-card-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px;font-size:13px;font-weight:600}
+@media (min-width:640px){.image-card.has-media:not(.is-wide){display:grid;grid-template-columns:minmax(180px,240px) 1fr;align-items:stretch}.image-card.has-media:not(.is-wide) .image-card-media img{max-height:280px}}
+.table-card{display:flex;flex-direction:column;gap:10px;padding:16px 18px}
+.table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.table-card table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.5}
+.table-card th,.table-card td{padding:9px 10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+.table-card thead th{background:var(--tile);color:var(--ink);font-weight:700;font-size:12.5px}
+.table-card tbody tr:last-child td{border-bottom:0}
+.diagram{display:flex;flex-direction:column;gap:12px;padding:18px 20px}
+.diagram-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.diagram-item{position:relative;min-width:0}
+.diagram-card{display:flex;flex-direction:column;align-items:flex-start;gap:4px;height:100%;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:var(--tile);overflow-wrap:anywhere}
+.diagram-fig{align-self:center;width:104px;height:104px;object-fit:contain;border:1px solid var(--border);border-radius:10px;background:#fff}
+.diagram-badge{padding:1px 8px;border-radius:9999px;background:var(--green-soft);color:var(--green);font-size:11.5px;font-weight:700}
+.diagram-label{font-size:14.5px;line-height:1.4;color:var(--ink)}
+.diagram-value{font-size:13px;line-height:1.6}
+.diagram-marker{display:none}
+.diagram-caption{margin:0}
+.dg-steps .diagram-list{grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px}
+.dg-steps .diagram-marker{position:absolute;top:-9px;left:12px;z-index:1;display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800}
+.dg-steps .diagram-item:not(:last-child)::after{content:'→';position:absolute;top:50%;right:-16px;width:14px;color:var(--accent);font-size:15px;font-weight:800;text-align:center;transform:translateY(-50%)}
+.dg-compare .diagram-list{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.dg-compare .diagram-card{background:var(--surface);border-top:3px solid var(--accent)}
+.dg-compare .diagram-item:nth-child(even) .diagram-card{border-top-color:var(--green)}
+.dg-timeline .diagram-list{gap:0}
+.dg-timeline .diagram-item{padding:0 0 14px 28px}
+.dg-timeline .diagram-item::before{content:'';position:absolute;top:6px;bottom:-6px;left:6px;width:2px;background:var(--border)}
+.dg-timeline .diagram-item:last-child::before{display:none}
+.dg-timeline .diagram-marker{position:absolute;top:4px;left:0;z-index:1;display:block;width:14px;height:14px;border:3px solid var(--surface);border-radius:50%;background:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.dg-timeline .diagram-card{background:transparent;border:0;padding:0}
+.dg-timeline .diagram-badge{order:-1}
+.refs{padding:0}
+.refs>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;padding:14px 16px;font-size:14px;font-weight:700;color:var(--ink);min-height:44px}
+.refs>summary::-webkit-details-marker{display:none}
+.refs-chevron{color:var(--muted);font-size:12px;font-weight:600}.refs[open] .refs-chevron{transform:rotate(90deg)}
+.refs-body{display:flex;flex-direction:column;padding:0 16px 14px;border-top:1px solid var(--border);gap:12px}
+.ref-list{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.ref-item{display:flex;flex-direction:column;gap:6px;padding-bottom:12px;border-bottom:1px solid var(--border)}.ref-item:last-child{padding-bottom:0;border-bottom:0}
+.ref-title{font-size:13.5px;font-weight:700;color:var(--ink);text-decoration:none}a.ref-title:hover{color:var(--green);text-decoration:underline}
+.ref-ko{margin:0;padding:9px 12px;border-left:3px solid var(--green);background:var(--tile);border-radius:0 8px 8px 0;font-size:13.5px;line-height:1.65;color:var(--ink);font-weight:500}
+.ref-lang-tag{display:inline-block;margin-right:6px;font-size:11px;font-weight:700;color:var(--green)}
+.ref-orig{margin:0;padding:7px 11px;background:var(--surface);border:1px dashed var(--border);border-radius:8px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.ref-excerpt{margin:0;font-size:13px;line-height:1.6}
+.cc-note{margin:0;padding-top:8px;border-top:1px dashed var(--border);font-size:11.5px;line-height:1.5;color:var(--muted)}
+.questions-card{display:flex;flex-direction:column;gap:14px}
+.questions-card h2{font-family:var(--serif);margin:0;font-size:17px;color:var(--ink)}
+.nt-comments{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.nt-comments h2{font-family:var(--serif);margin:0;font-size:17px;color:var(--ink)}
+.nt-comments .nt-guide{margin:0;font-size:13px;color:var(--muted,#6b7280)}
+.questions{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.question-item{display:flex;align-items:flex-start;gap:8px;padding:10px 12px;border-radius:10px;background:var(--tile);font-size:14px;line-height:1.6;color:var(--ink)}
+.question-num{flex:none;font-weight:700;color:var(--green)}
+@media (max-width:720px){.title{font-size:22px}.header-card,.paragraph-card{padding:16px 16px}.diagram-fig{width:84px;height:84px}.dg-steps .diagram-item:not(:last-child)::after{content:'↓';top:auto;bottom:-16px;right:auto;left:calc(50% - 7px);transform:none}}
+
+.nt-share,.nt-subscribe{cursor:pointer;font:inherit}
+.nt-green{background:#2f6b3f;color:#fff;border-radius:999px;padding:8px 16px;text-decoration:none;display:inline-block}
+.nt-invite{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+.nt-invite .nt-guide{margin:0;flex:1 1 100%}
+.nt-toast{font-size:13px;color:#2f6b3f}
+.nt-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0}
+</style>
+</head>
+<body>
+<div class="wrap reader"><nav class="topnav" aria-label="사이트"><a class="brand" href="../index.html">☀️ 정오의 사유</a><span class="links"><a href="../index.html">📖 서가</a><a href="../about.html">✨ 소개</a><a class="btn nt-subscribe" href="https://forms.gle/gPoKonKnA33YcTCFA" target="_blank" rel="noopener noreferrer">✉️ 구독 신청</a></span></nav><nav class="reader-nav" aria-label="호 이동"><a class="btn" href="../index.html">← 서가로</a><span class="pair"><a class="btn" href="2026-12-20.html">◀ 이전 호</a><span class="btn off">다음 호 ▶</span></span></nav><article class="article"><header class="card header-card"><div class="header-top"><span class="source-badge">🌿 정오의 사유</span><div class="meta-line"><span class="issue-no">제3호</span><span>2026-12-21</span><span>약 5분</span><span>철학·심리</span></div></div><h1 class="title">순위가 삶을 설명할 때</h1><div class="subtitle">핀란드의 행복 순위에서 출발해, 우리가 당연하게 받아들인 질문의 범위를 살핀다.</div><div class="tags"><span class="tag">행복</span><span class="tag">측정</span><span class="tag">정치철학</span><span class="tag">아프리카 철학</span></div><div class="credits"><span>📚 자료·원문 검증 🦄 나래 · ✍️ 에세이 집필 🐸 지음</span></div></header><figure class="hero-card"><div class="hero-media"><img src="../assets/2026-12-21/img_2.jpg" alt="접이식 자" loading="lazy"></div><figcaption class="hero-caption"><strong>접이식 자</strong><span>눈금은 길이를 서로 견줄 수 있게 한다. 같은 물건의 무게를 알려면 다른 도구가 필요하다.</span><a class="credit-link" href="https://en.wikipedia.org/wiki/Ruler" rel="noopener noreferrer">출처 ↗</a></figcaption></figure><section class="card paragraph-card"><p class="prose">2018년 이후 핀란드는 해마다 세계행복보고서 1위 자리를 지켜 왔다. 인문·심리 매체 사이키(Psyche)가 소개한 영상에서 시선이 멈추는 대목은 1위라는 결과보다, 그 순위를 매기는 데 쓰인 질문이 단 하나라는 사실이다. 널리 인용되는 순위는 갤럽 세계 여론조사의 단일 문항 응답을 바탕으로 삼는다. 기자 조스 퐁은 이 응답 뒤에 문화적 편향과 국내총생산 같은 경제 요인이 어떻게 얽혀 있는지 짚어 냈다. 보고서에 담긴 수많은 자료 가운데 한 문항의 순위만 돋보일 때, 그 숫자는 어떻게 한 나라 사람들의 행복 전체를 대신하는 말이 되어 버릴까?</p></section><section class="card paragraph-card"><p class="prose">숫자 옆에서 질문이 떨어져 나가면, 그 숫자가 어디까지를 재고 있는지 흐려진다. 집을 구할 때 월세 낮은 순으로 목록을 세우면 어느 집이 저렴한지는 한눈에 들어온다. 하지만 그 순서만 들여다보다 보면 출퇴근 거리나 저녁에 창문을 열었을 때 들리는 소음까지 이미 따져 본 듯한 착각이 들기 쉽다. 행복 순위도 다르지 않다. 같은 문항에 대한 응답을 나란히 견주는 데는 순위가 분명 쓸모 있다. 다만 ‘좋은 삶’을 떠올릴 때 무엇을 기준으로 삼는지, 그 만족을 점수로 얼마나 후하게 매기는지는 문화와 생활 여건에 따라 달라진다. 순위표만 펼쳐 놓으면 그런 결의 차이는 좀처럼 보이지 않는다.</p></section><section class="card paragraph-card"><p class="prose">질문을 생략한 숫자가 시야를 좁히는 일은 통계에만 머물지 않는다. 정치학자 루이스 하츠가 1955년 『미국의 자유주의 전통』에서 주목한 것도 사람들이 정치적 견해를 꺼낼 때 이미 전제로 깔려 있던 기준이었다. 하츠에 따르면 냉전 초기 미국에서는 민주적 자본주의에 대한 강한 애착과 사회주의를 악마화하는 분위기가 맞물려 돌아갔다. ‘적색 공포’가 퍼진 사회에서는 어떤 제안이 실제로 무엇을 바꾸는지 듣기도 전에, 말을 꺼낸 사람의 정치적 입장부터 문제 삼기 쉬웠다. 그가 우려한 것은 의견이 닮았다는 사실 자체가 아니라, 다른 의견을 내놓는 데 따르는 무거운 부담이었다. 그 부담이 커질수록 광장에 들리는 목소리는 더 비슷해지고, 그 비슷함은 다시 모두가 같은 생각을 한다는 착시를 낳는다.</p></section><section class="card paragraph-card"><p class="prose">행복 순위를 전하는 기사 제목과 정치적 이견을 누르는 분위기는 물론 전혀 다른 무대에서 벌어진다. 순위표에서는 비교의 근거가 된 질문이 제목에서 빠지기 쉽고, 하츠가 그린 정치에서는 공론장에 올라올 수 있는 의견의 폭 자체가 좁아진다. 그래도 둘을 나란히 놓고 보면 공통된 시선이 생긴다. 결과가 얼마나 또렷해 보이는지만큼이나, 그 결과가 만들어지는 동안 무엇이 빠져나갔는지 묻게 되는 것이다. 행복이라는 말 뒤에는 조사 문항이 숨어 있고, 누구나 동의하는 듯한 정치적 상식 뒤에는 어떤 말을 꺼내기 어려웠는지에 관한 역사가 깔려 있다.</p></section><section class="image-card has-media is-wide"><div class="image-card-media"><a href="../assets/2026-12-21/diagram_1.png" target="_blank" rel="noopener noreferrer"><img src="../assets/2026-12-21/diagram_1.png" alt="하나의 숫자가 가리는 것, 질문이 드러내는 것" loading="lazy"></a></div><div class="image-card-body"><span class="image-label">편집 인포그래픽 · 철학·심리</span><h3 class="image-card-title">하나의 숫자가 가리는 것, 질문이 드러내는 것</h3><p class="image-card-caption">순위나 상식처럼 분명해 보이는 결과 뒤에는 생략된 질문과 조건이 놓여 있다. 반복되는 좌절(오누마)을 계기로 숫자 곁에 질문을 되돌려 놓으면, 비교의 유용성은 살리면서도 가려졌던 삶의 변화를 읽을 수 있다.</p><div class="image-card-actions"><a href="../assets/2026-12-21/diagram_1.png" target="_blank" rel="noopener noreferrer">원본 크게 보기 ↗</a></div></div></section><section class="card table-card"><h2 class="sec-heading">🧭 결과를 읽을 때 되짚을 기준</h2><div class="table-wrap"><table><thead><tr><th>항목</th><th>드러나는 것</th><th>함께 살필 것</th></tr></thead><tbody><tr><td>행복 순위</td><td>같은 문항에 대한 응답의 상대적 순서</td><td>응답자가 점수를 매길 때 떠올린 문화·생활 조건</td></tr><tr><td>정치적 합의</td><td>공개적으로 드러난 다수의 동의</td><td>다른 의견을 말할 때 따랐던 사회적 부담</td></tr></tbody></table></div></section><section class="card paragraph-card"><p class="prose">그렇다면 익숙한 기준에서 무엇이 빠졌는지 알아차리는 계기는 어디서 올까. 뜻밖에도 그 출발점은 좌절일 수 있다. 『인터넷 철학 백과사전』의 아프리카 철학사 항목은 소크라테스와 아리스토텔레스가 철학의 시작을 ‘경이’에 두었다는 고전적 설명을 먼저 짚은 뒤, 최근 아프리카 철학계의 한 해석을 소개한다. 경외를 뜻하는 타우마제인(thaumazein)과 호기심을 뜻하는 미라쿨룸(miraculum) 곁에, 좌절을 가리키는 오누마(ọnụma)를 경이의 또 다른 갈래로 놓는 관점이다. 이 좌절에는 구체적인 역사가 서려 있다. 1920년대 서구에서 공부하고 돌아온 아프리카인들은 유학지에서는 인종차별을 겪었고, 고향으로 돌아와서도 식민 당국의 부당한 대우를 피할 수 없었다.</p></section><section class="card paragraph-card"><p class="prose">그 경험을 사유의 출발점으로 읽으면 좌절이 하는 역할이 한결 선명해진다. 대륙과 장소가 바뀌었는데도 똑같은 대우가 되풀이되었다는 사실은, 매번 겪은 일을 그저 그때 만난 개인의 태도 탓으로만 돌리기 어렵게 만든다. 일상에서도 마찬가지다. 신청서를 꼼꼼히 채워 냈는데 같은 이유로 자꾸 반려되면, 어느 순간부터는 내 답을 고치는 대신 신청서의 항목과 심사 기준 자체를 따져 보게 된다. 물론 식민지의 차별과 서류 반려가 같은 무게일 수는 없다. 다만 이 작은 비유가 가리키는 지점은 분명하다. 반복되는 좌절은 우리의 시선을 개별 사건에서 그 사건을 되풀이하게 만드는 기준과 조건으로 옮겨 놓는다.</p></section><section class="card paragraph-card"><p class="prose">다음에 행복 순위를 마주하게 되면, 1위라는 숫자 곁에 ‘갤럽의 한 문항에 대한 응답’이라는 설명을 슬며시 붙여 읽어 볼 수 있다. 그 한 줄을 되돌려 놓는 것만으로 숫자는 비교 도구로서의 쓸모를 유지하면서도, 숫자 너머에 가려져 있던 맥락을 함께 드러낸다. 내 삶을 돌아볼 때도 다르지 않다. 오늘의 만족도를 점수로 적고, 그 점수를 매길 때 가장 먼저 떠오른 일을 한 문장만 덧붙여 보는 것이다. 지난주와 똑같은 점수가 나와도 곁에 적은 문장은 달라져 있을 수 있다. 그 작은 차이까지 읽어 낼 때, 숫자 하나로는 지나치기 쉬웠던 내 생활의 진짜 변화가 비로소 눈에 들어온다.</p></section><details class="card refs"><summary><span>📚 참고 자료 (3건)</span><span class="refs-chevron" aria-hidden="true">›</span></summary><div class="refs-body"><ul class="ref-list"><li class="ref-item"><a class="ref-title" href="https://psyche.co/videos/is-finland-the-worlds-happiest-country-it-depends-on-what-you-ask" rel="noopener noreferrer">The happiest people in the world? ↗</a><p class="ref-ko"><span class="ref-lang-tag">🇰🇷 한국어 번역</span>갤럽 세계 여론조사의 한 문항에 대한 응답이다.</p><p class="ref-orig"><span class="ref-lang-tag">원문 (en)</span>the answers to a single question from the Gallup World Poll</p></li><li class="ref-item"><a class="ref-title" href="https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america" rel="noopener noreferrer">Liberal absolutism ↗</a><p class="ref-ko"><span class="ref-lang-tag">🇰🇷 한국어 번역</span>‘민주적 자본주의’를 강박적으로 받아들이고 사회주의를 악마처럼 여기는 태도다.</p><p class="ref-orig"><span class="ref-lang-tag">원문 (en)</span>a compulsive embrace of ‘democratic capitalism’ and a demonisation of socialism</p></li><li class="ref-item"><span class="ref-title">History of African Philosophy | Internet Encyclopedia of Philosophy</span><p class="ref-ko"><span class="ref-lang-tag">🇰🇷 한국어 번역</span>‘좌절’로 풀이하는 오누마는 아프리카 철학이 체계적으로 전개되는 계기가 된 경이의 한 갈래로 여겨진다.</p><p class="ref-orig"><span class="ref-lang-tag">원문 (en)</span>called ọnụma interpreted as ‘frustration,’ which is regarded as the subset of wonder that jump-started the systematic African philosophy.</p></li></ul><p class="cc-note">인용 사진·명화·지식고 발췌는 Wikimedia Commons(CC BY-SA), 메트로폴리탄 미술관(CC0), NASA 등 각 원저작자 및 라이선스 조건을 따릅니다.</p></div></details><section class="card questions-card"><h2>💭 오늘의 사유 질문</h2><ol class="questions"><li class="question-item"><span class="question-num">1</span><span>오늘 내 삶의 만족도에 점수를 매긴다면, 그 점수에 가장 크게 반영되는 경험은 무엇일까?</span></li><li class="question-item"><span class="question-num">2</span><span>최근 비슷한 좌절을 몇 번 겪었다면, 그때마다 되풀이된 조건은 무엇일까?</span></li></ol></section><section id="comments" class="card nt-card nt-comments" aria-label="질문에 대한 생각 나누기"><h2>💬 질문에 대한 생각 나누기</h2><p class="nt-guide">위 질문에 떠오른 짧은 생각이나 감상을 편하게 남겨 주세요. 호별로 따로 모여 언제든 다시 꺼내 볼 수 있습니다.</p><div class="giscus"></div><script src="https://giscus.app/client.js" data-repo="jwclawbot/noon-thought" data-repo-id="R_kgDOWaGFBw" data-category="General" data-category-id="DIC_kwDOWaGFB84DN5bS" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="light" data-lang="ko" data-loading="lazy" crossorigin="anonymous" async></script></section><section class="card nt-invite" aria-label="지인 초대"><p class="nt-guide">마음에 드셨다면 지인에게 알려 주세요.</p><a class="btn nt-green nt-subscribe" href="https://forms.gle/gPoKonKnA33YcTCFA" target="_blank" rel="noopener noreferrer">✉️ 구독 신청하기 →</a><button type="button" class="btn nt-share" data-nt-share data-label="🔗 지인에게 공유">🔗 지인에게 공유</button><span class="nt-toast" role="status" aria-live="polite"></span></section></article><nav class="reader-nav" aria-label="호 이동"><a class="btn" href="../index.html">← 서가로</a><span class="pair"><a class="btn" href="2026-12-20.html">◀ 이전 호</a><span class="btn off">다음 호 ▶</span></span></nav><footer class="foot">📅 요일별 결: 🧠 월 철학·심리 | 🎨 화 미술·건축 | 🏛️ 수 역사·법·사회 | 🎵 목 음악·청각 | 🔭 금 천체·생물·과학사 | ⚙️ 토 기술×인문 | 📖 일 문학·신화·사유</footer><footer class="team-foot"><ul class="mini-team"><li><img class="av" src="../assets/avatars/jiwoong.jpg" alt="지웅" loading="lazy"><span>지웅 편집장</span></li><li><img class="av" src="../assets/avatars/narae.jpg" alt="나래" loading="lazy"><span>🦄 나래 큐레이터</span></li><li><img class="av" src="../assets/avatars/jieum.jpg" alt="지음" loading="lazy"><span>🐸 지음 필진</span></li><li><img class="av" src="../assets/avatars/maru.jpg" alt="마루" loading="lazy"><span>🐯 마루 감수</span></li></ul><p>© 2026 정오의 사유 (발행인 지웅). 본 사이트의 기획·편집 및 자체 도판은 발행인이 제작·편집했으며(AI 편집진 협업), 링크 공유와 출처 표기 인용은 자유로우나 무단 전재·상업적 이용은 금합니다.</p><p>인용 사진·명화·지식고 발췌는 Wikimedia Commons(CC BY-SA), 메트로폴리탄 미술관(CC0), NASA 등 각 원저작자 및 라이선스 조건을 따릅니다.</p></footer></div>
+<script>(function(){
+var T=2200;
+function done(b,t,msg){t.textContent=msg;var o=b.getAttribute('data-label');b.textContent='✅ 링크가 복사되었습니다';
+setTimeout(function(){b.textContent=o;t.textContent='';},T);}
+function fallbackCopy(txt){var a=document.createElement('textarea');a.value=txt;a.setAttribute('readonly','');
+a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(a);return ok;}
+document.querySelectorAll('[data-nt-share]').forEach(function(b){
+var t=b.parentNode.querySelector('.nt-toast')||document.createElement('span');
+b.addEventListener('click',function(){
+var title=document.title,url=window.location.href;
+if(navigator.share){navigator.share({title:title,text:title,url:url}).catch(function(e){if(e&&e.name==='AbortError')return;});return;}
+var txt=title+'\n'+url;
+if(navigator.clipboard&&navigator.clipboard.writeText){
+navigator.clipboard.writeText(txt).then(function(){done(b,t,'');},function(){if(fallbackCopy(txt))done(b,t,'');});
+}else if(fallbackCopy(txt)){done(b,t,'');}
+});});
+})();</script>
+</body>
+</html>
