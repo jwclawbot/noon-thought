@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2f6f58">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="robots" content="noindex, nofollow">
+<title>헌책방에서 깨어난 첼로 한 대의 건축 · 정오의 사유 제6호</title>
+<style>
+:root{--bg:#f7f4ee;--surface:#ffffff;--border:#e6dfd8;--tile:#f3efe6;--ink:#141413;--text:#3d3d3a;--muted:#77746c;--accent:#9a4a30;--accent-soft:#f6e7e0;--green:#205c45;--green-soft:#e4efea;--gold-soft:#f7f0df;--gold-ink:#6b4e12;--radius:12px;--serif:'AppleMyungjo','NanumMyeongjo','Noto Serif KR',Georgia,serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;line-height:1.7;word-break:keep-all}
+a{color:var(--green)}a:hover{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:16px 16px 56px;display:flex;flex-direction:column;gap:16px}
+.wrap.reader{max-width:720px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 22px;margin:0}
+.meta{font-size:12.5px;color:var(--muted);font-weight:500}
+.foot{padding-top:14px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border:1px solid var(--border);border-radius:9999px;background:var(--surface);color:var(--ink);font:inherit;font-size:13px;font-weight:600;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--tile);color:var(--ink)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}.btn.dark:hover{background:#000;color:#fff}
+.btn.off{color:#b3aea3;background:var(--tile);cursor:default;pointer-events:none}
+
+.topnav{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:6px 0 10px;border-bottom:1px solid var(--border)}
+@media (min-width:640px){.topnav{flex-direction:row;align-items:center;justify-content:space-between}}
+.brand-icon,.banner-icon,.badge-icon{vertical-align:middle;border-radius:5px;flex:none}
+.topnav .brand{display:inline-flex;align-items:center;gap:8px;font-family:var(--serif);font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.topnav .links{display:flex;gap:8px;flex-wrap:nowrap}
+.topnav .links a{text-decoration:none;font-size:13.5px;font-weight:600;padding:6px 14px;border:1px solid var(--border);border-radius:9999px;background:var(--surface);color:var(--ink)}
+.topnav .links a[aria-current=page]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.team-foot{padding-top:14px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+.mini-team{display:flex;flex-wrap:wrap;gap:10px 18px;list-style:none;margin:0 0 12px;padding:0}
+.mini-team li{display:flex;align-items:center;gap:8px}
+.av{width:36px;height:36px;border-radius:50%;object-fit:cover;background:var(--tile);border:2px solid var(--surface);box-shadow:0 0 0 1px var(--border);display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);flex:none}
+.av.lg{width:84px;height:84px;font-size:30px}
+.team-foot p{margin:4px 0}
+
+.reader-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.reader-nav .pair{display:flex;gap:8px;flex-wrap:wrap}
+.header-card{display:flex;flex-direction:column;gap:12px}
+.header-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.meta-line{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:12.5px;color:var(--muted);font-weight:500}
+.source-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:9999px;background:var(--green-soft);color:var(--green);font-size:12px;font-weight:700}
+.issue-no{padding:2px 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:700}
+.title{margin:0;font-family:var(--serif);font-size:26px;line-height:1.32;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.subtitle{font-size:15.5px;line-height:1.6;color:var(--text)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{padding:2px 9px;border-radius:9999px;background:var(--tile);color:var(--text);font-size:12px;font-weight:700}
+.credits{padding-top:10px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+.credit-fallback{display:inline-flex;padding:2px 9px;border-radius:9999px;background:var(--gold-soft);color:var(--gold-ink);font-weight:700}
+.hero-card,.image-card{margin:0;padding:0;overflow:hidden;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)}
+.hero-media,.image-card-media{display:flex;justify-content:center;align-items:center;background:var(--tile);overflow:hidden}
+.hero-media img,.image-card-media img{display:block;width:auto;max-width:100%;height:auto;max-height:520px;object-fit:contain;margin:0 auto}
+.hero-caption{display:flex;flex-direction:column;gap:4px;padding:13px 16px;font-size:13px;line-height:1.55;color:var(--text)}
+.hero-caption strong{font-family:var(--serif);font-size:15px;color:var(--ink)}
+.credit-link{align-self:flex-start;color:var(--green);font-size:12px;font-weight:600;text-decoration:none}.credit-link:hover{text-decoration:underline}
+.article{display:flex;flex-direction:column;gap:16px}
+.paragraph-card{display:flex;flex-direction:column;gap:12px}
+.sec-heading{font-family:var(--serif);margin:0;font-size:18px;line-height:1.4;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.prose{margin:0;font-size:15.5px;line-height:1.85;color:var(--text);overflow-wrap:anywhere;white-space:pre-line}
+.quote{margin:2px 0 0;border-left:3px solid var(--accent);background:var(--tile);border-radius:0 8px 8px 0;padding:10px 14px;font-size:14px;line-height:1.7;color:var(--ink)}
+.image-card-media{padding:12px}.image-card-media img{max-height:360px;border-radius:8px}
+.image-card-media a{display:block;max-width:100%;min-width:0;cursor:zoom-in}
+.image-card.is-wide{display:flex;flex-direction:column}
+.image-card.is-wide .image-card-media a,.image-card.is-wide .image-card-media img{width:100%}
+.image-card.is-wide .image-card-media img{max-height:none}
+.image-card-body{display:flex;flex-direction:column;gap:6px;padding:14px 16px}
+.image-label{align-self:flex-start;padding:2px 8px;border-radius:6px;background:var(--tile);color:var(--muted);font-size:11.5px;font-weight:700}
+.image-card-title{font-family:var(--serif);margin:0;font-size:16px;line-height:1.4;color:var(--ink)}
+.image-card-caption{margin:0;font-size:13.5px;line-height:1.6}
+.image-card-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px;font-size:13px;font-weight:600}
+@media (min-width:640px){.image-card.has-media:not(.is-wide){display:grid;grid-template-columns:minmax(180px,240px) 1fr;align-items:stretch}.image-card.has-media:not(.is-wide) .image-card-media img{max-height:280px}}
+.table-card{display:flex;flex-direction:column;gap:10px;padding:16px 18px}
+.table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.table-card table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.5}
+.table-card th,.table-card td{padding:9px 10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+.table-card thead th{background:var(--tile);color:var(--ink);font-weight:700;font-size:12.5px}
+.table-card tbody tr:last-child td{border-bottom:0}
+.diagram{display:flex;flex-direction:column;gap:12px;padding:18px 20px}
+.diagram-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.diagram-item{position:relative;min-width:0}
+.diagram-card{display:flex;flex-direction:column;align-items:flex-start;gap:4px;height:100%;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:var(--tile);overflow-wrap:anywhere}
+.diagram-fig{align-self:center;width:104px;height:104px;object-fit:contain;border:1px solid var(--border);border-radius:10px;background:#fff}
+.diagram-badge{padding:1px 8px;border-radius:9999px;background:var(--green-soft);color:var(--green);font-size:11.5px;font-weight:700}
+.diagram-label{font-size:14.5px;line-height:1.4;color:var(--ink)}
+.diagram-value{font-size:13px;line-height:1.6}
+.diagram-marker{display:none}
+.diagram-caption{margin:0}
+.dg-steps .diagram-list{grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px}
+.dg-steps .diagram-marker{position:absolute;top:-9px;left:12px;z-index:1;display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800}
+.dg-steps .diagram-item:not(:last-child)::after{content:'→';position:absolute;top:50%;right:-16px;width:14px;color:var(--accent);font-size:15px;font-weight:800;text-align:center;transform:translateY(-50%)}
+.dg-compare .diagram-list{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.dg-compare .diagram-card{background:var(--surface);border-top:3px solid var(--accent)}
+.dg-compare .diagram-item:nth-child(even) .diagram-card{border-top-color:var(--green)}
+.dg-timeline .diagram-list{gap:0}
+.dg-timeline .diagram-item{padding:0 0 14px 28px}
+.dg-timeline .diagram-item::before{content:'';position:absolute;top:6px;bottom:-6px;left:6px;width:2px;background:var(--border)}
+.dg-timeline .diagram-item:last-child::before{display:none}
+.dg-timeline .diagram-marker{position:absolute;top:4px;left:0;z-index:1;display:block;width:14px;height:14px;border:3px solid var(--surface);border-radius:50%;background:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.dg-timeline .diagram-card{background:transparent;border:0;padding:0}
+.dg-timeline .diagram-badge{order:-1}
+.refs{padding:0}
+.refs>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;padding:14px 16px;font-size:14px;font-weight:700;color:var(--ink);min-height:44px}
+.refs>summary::-webkit-details-marker{display:none}
+.refs-chevron{color:var(--muted);font-size:12px;font-weight:600}.refs[open] .refs-chevron{transform:rotate(90deg)}
+.refs-body{display:flex;flex-direction:column;padding:0 16px 14px;border-top:1px solid var(--border);gap:12px}
+.ref-list{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.ref-item{display:flex;flex-direction:column;gap:6px;padding-bottom:12px;border-bottom:1px solid var(--border)}.ref-item:last-child{padding-bottom:0;border-bottom:0}
+.ref-title{font-size:13.5px;font-weight:700;color:var(--ink);text-decoration:none}a.ref-title:hover{color:var(--green);text-decoration:underline}
+.ref-ko{margin:0;padding:9px 12px;border-left:3px solid var(--green);background:var(--tile);border-radius:0 8px 8px 0;font-size:13.5px;line-height:1.65;color:var(--ink);font-weight:500}
+.ref-lang-tag{display:inline-block;margin-right:6px;font-size:11px;font-weight:700;color:var(--green)}
+.ref-orig{margin:0;padding:7px 11px;background:var(--surface);border:1px dashed var(--border);border-radius:8px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.ref-excerpt{margin:0;font-size:13px;line-height:1.6}
+.cc-note{margin:0;padding-top:8px;border-top:1px dashed var(--border);font-size:11.5px;line-height:1.5;color:var(--muted)}
+.questions-card{display:flex;flex-direction:column;gap:14px}
+.questions-card h2{font-family:var(--serif);margin:0;font-size:17px;color:var(--ink)}
+.nt-comments{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.nt-comments h2{font-family:var(--serif);margin:0;font-size:17px;color:var(--ink)}
+.nt-comments .nt-guide{margin:0;font-size:13px;color:var(--muted,#6b7280)}
+.questions{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.question-item{display:flex;align-items:flex-start;gap:8px;padding:10px 12px;border-radius:10px;background:var(--tile);font-size:14px;line-height:1.6;color:var(--ink)}
+.question-num{flex:none;font-weight:700;color:var(--green)}
+@media (max-width:720px){.title{font-size:22px}.header-card,.paragraph-card{padding:16px 16px}.diagram-fig{width:84px;height:84px}.dg-steps .diagram-item:not(:last-child)::after{content:'↓';top:auto;bottom:-16px;right:auto;left:calc(50% - 7px);transform:none}}
+
+.nt-share,.nt-subscribe{cursor:pointer;font:inherit}
+.nt-green{background:#2f6b3f;color:#fff;border-radius:999px;padding:8px 16px;text-decoration:none;display:inline-block}
+.nt-invite{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+.nt-invite .nt-guide{margin:0;flex:1 1 100%}
+.nt-toast{font-size:13px;color:#2f6b3f}
+.nt-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0}
+
+.fn-link{display:inline-block;vertical-align:.25em;margin:0 .15em;padding:0 .38em;min-width:1.6em;text-align:center;border:1px solid var(--border);border-radius:6px;background:var(--tile);font-size:.72em;font-weight:700;line-height:1.65;text-decoration:none}
+.fn-link:hover,.fn-link[aria-expanded=true]{background:var(--green-soft);color:var(--green);border-color:var(--green)}
+.fn-popover{position:fixed;inset:auto;z-index:10;display:grid;gap:6px;width:min(320px,calc(100vw - 24px));max-height:calc(100vh - 16px);overflow:auto;overscroll-behavior:contain;margin:0;padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--ink);box-shadow:0 8px 28px rgba(0,0,0,.22);font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+.fn-actions{display:flex;flex-wrap:wrap;gap:8px}
+.fn-actions a,.fn-actions button{padding:3px 0;border:0;background:transparent;color:var(--green);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
+.ref-flash{border-radius:6px;background:var(--green-soft);outline:2px solid var(--green);outline-offset:3px}
+
+.nt-audio{min-width:0;display:grid;gap:8px;margin:6px 0;padding:10px;border:1px solid var(--border);border-radius:12px;background:var(--tile)}
+.nt-audio audio{display:block;width:100%;min-width:0}
+.nt-audio-credit{margin:0;overflow-wrap:anywhere}
+.nt-audio-markers{display:flex;flex-wrap:wrap;gap:6px}
+.nt-audio-markers .btn{min-height:36px;max-width:100%;white-space:normal;overflow-wrap:anywhere;font:inherit;font-size:13px;cursor:pointer}
+
+.nt-audio .nt-stage-box:not([hidden]){display:grid;gap:12px;min-width:0}
+.nt-stage{display:grid;gap:11px;padding-top:6px;min-width:0}
+.nt-stage-row{display:flex;justify-content:center;gap:4px;min-width:0}
+.nt-seat{flex:0 1 72px;min-width:0;height:28px;padding:0 2px;border-radius:14px;display:flex;align-items:center;justify-content:center;transform:translateY(var(--arc,0));background:var(--tile);color:var(--muted);font-size:12px;letter-spacing:-.04em;white-space:nowrap;overflow:hidden}
+.nt-seat.is-on{background:var(--tone);color:#17150f;font-weight:700}
+.nt-audio[data-nt-rich]{background:var(--surface);gap:12px;padding:14px}
+.nt-solo-stage{min-width:0;border-radius:8px;background:linear-gradient(#0f1117,#090b10)}
+.nt-solo-stage .nt-stage-notes{min-width:0;height:100px;border-radius:8px 8px 0 0;background:transparent}
+.nt-solo{display:block;width:100%;min-width:0;height:330px;border-radius:0 0 8px 8px;cursor:pointer}
+@media (max-width:520px){.nt-solo{height:250px}.nt-solo-stage .nt-stage-notes{height:84px}}
+html[data-eink="1"] .nt-solo-stage{background:#fff}
+.nt-stage-notes{display:block;width:100%;height:70px;border-radius:8px;background:var(--bg);cursor:pointer}
+.nt-play-row{display:flex;align-items:center;gap:12px}
+.nt-audio-toggle{flex:none;width:48px;height:48px;padding:0;border:0;border-radius:50%;background:var(--green);color:#fff;cursor:pointer;display:grid;place-items:center}
+.nt-bar{flex:1;min-width:0;display:grid;gap:4px}
+.nt-track{position:relative;height:24px}
+.nt-audio-scrubber{display:block;width:100%;height:24px;min-width:0;margin:0;accent-color:var(--green);cursor:pointer}
+.nt-track b{position:absolute;top:6px;width:2px;height:12px;background:var(--muted);pointer-events:none}
+.nt-times{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.nt-passage{display:grid;gap:3px;padding-top:12px;border-top:1px solid var(--border)}
+.nt-passage strong{font-size:15px;line-height:1.45}
+.nt-passage p{margin:0;min-height:66px;font-size:14px;line-height:22px;color:var(--text);word-break:keep-all;overflow-wrap:anywhere}
+.nt-audio.is-solo{
+  --nt-hall:#0d1017;--nt-hall-border:#232836;--nt-hall-ink:#e9ecf2;--nt-hall-muted:#98a2b3;
+  --nt-hall-control:#171c27;--nt-hall-accent:#e8b86d;--nt-hall-icon:#15120d;
+  background:var(--nt-hall);border-color:var(--nt-hall-border);color:var(--nt-hall-ink);color-scheme:dark;
+}
+.nt-audio.is-solo .nt-audio-toggle{background:var(--nt-hall-accent);color:var(--nt-hall-icon)}
+.nt-audio.is-solo .nt-audio-scrubber{accent-color:var(--nt-hall-accent)}
+.nt-audio.is-solo .nt-track b{background:var(--nt-hall-muted)}
+.nt-audio.is-solo :is(.nt-audio-time,.nt-times,.nt-audio-credit){color:var(--nt-hall-muted)}
+.nt-audio.is-solo .nt-passage{border-color:var(--nt-hall-border)}
+.nt-audio.is-solo .nt-passage p{color:var(--nt-hall-ink)}
+.nt-audio.is-solo .nt-audio-markers .btn{border-color:var(--nt-hall-border);background:var(--nt-hall-control);color:var(--nt-hall-ink)}
+.nt-audio.is-solo .nt-audio-markers .btn[aria-current="true"]{border-color:var(--nt-hall-accent);color:var(--nt-hall-accent)}
+.nt-audio.is-solo :is(.nt-audio-toggle,.nt-audio-markers .btn):hover{box-shadow:0 0 0 1px var(--nt-hall-accent)}
+.nt-audio.is-solo :focus-visible{outline:2px solid var(--nt-hall-accent);outline-offset:2px}
+html[data-eink="1"] .nt-audio.is-solo{
+  --nt-hall:#fff;--nt-hall-border:#000;--nt-hall-ink:#000;--nt-hall-muted:#000;
+  --nt-hall-control:#fff;--nt-hall-accent:#000;--nt-hall-icon:#fff;color-scheme:light;
+}
+.paragraph-card.nt-timed{background:transparent}
+.paragraph-card.nt-timed.is-now{background:var(--surface)}
+.nt-at:not([hidden]){align-self:flex-start;display:inline-block;min-height:36px;padding:0 12px;border:0;border-radius:18px;background:var(--green-soft);color:var(--green);font:inherit;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;cursor:pointer}
+.nt-timed.is-now .nt-at{background:var(--green);color:#fff}
+.nt-strip:not([hidden]){position:fixed;z-index:30;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:560px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:16px;background:#22362e;color:#fff}
+.nt-strip .nt-audio-toggle{background:#fff;color:#22362e}
+.nt-strip-text{flex:1;min-width:0;display:grid;gap:2px;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.nt-strip-text strong,.nt-strip-text span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nt-strip-text strong{font-size:15px;line-height:1.4}
+.nt-strip-text span{font-size:12px;color:#c5d3cb;font-variant-numeric:tabular-nums}
+.nt-strip button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.nt-dots{flex:none;width:92px;height:58px}
+body:has(.nt-strip:not([hidden])){padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+</style>
+</head>
+<body>
+<div class="wrap reader"><nav class="topnav" aria-label="사이트"><a class="brand" href="../index.html"><img class="brand-icon" src="../assets/favicon.svg" alt="" width="22" height="22" aria-hidden="true">정오의 사유</a><span class="links"><a href="../index.html">📖 서가</a><a href="../about.html">✨ 소개</a><a class="btn nt-subscribe" href="https://forms.gle/gPoKonKnA33YcTCFA" target="_blank" rel="noopener noreferrer">✉️ 구독 신청</a></span></nav><nav class="reader-nav" aria-label="호 이동"><a class="btn" href="../index.html">← 서가로</a><span class="pair"><a class="btn" href="2026-12-23.html">◀ 이전 호</a><span class="btn off">다음 호 ▶</span></span></nav><article class="article"><header class="card header-card"><div class="header-top"><span class="source-badge"><img class="badge-icon" src="../assets/favicon.svg" alt="" width="16" height="16" aria-hidden="true">정오의 사유</span><div class="meta-line"><span class="issue-no">제6호</span><span>2026-12-24</span><span>약 6분</span><span>음악·청각</span></div></div><h1 class="title">헌책방에서 깨어난 첼로 한 대의 건축</h1><div class="subtitle">바흐 〈무반주 첼로 모음곡 1번 전주곡〉을 들으며, 100년 잠들었던 악보와 두 대처럼 울리는 소리의 비밀을 해부한다.</div><div class="tags"><span class="tag">바흐</span><span class="tag">무반주 첼로</span><span class="tag">음악 감상</span><span class="tag">파블로 카잘스</span></div><div class="credits"><span>📚 자료·원문 검증 🦄 나래 · ✍️ 에세이 집필 🐯 마루</span></div></header><figure class="hero-card"><div class="hero-media"><img src="../assets/2026-12-24/showcase_p2_manuscript.jpg" alt="안나 막달레나 바흐 필사본 표지와 《무반주 첼로 모음곡 1번 전주곡》 첫 장" loading="lazy"></div><figcaption class="hero-caption"><strong>안나 막달레나 바흐 필사본 표지와 《무반주 첼로 모음곡 1번 전주곡》 첫 장</strong><span>바흐의 친필 악보는 영영 사라지고, 두 번째 아내 안나 막달레나가 직접 옮겨 적은 필사본(왼쪽 표지 · 오른쪽 1번 전주곡 악보)이 오늘날 수많은 해석의 출발점이 되었다.</span><a class="credit-link" href="https://commons.wikimedia.org/wiki/File:Bach_-_Suites_pour_violoncelle_-_Manuscript_Anna_Magdalena_Bach.djvu" rel="noopener noreferrer">출처 ↗</a></figcaption></figure><section class="card paragraph-card nt-timed"><h2 class="sec-heading">1. 재생 버튼을 누르고, 첫 14초의 바닥을 들어 보라</h2><button type="button" class="nt-at" data-nt-at="0" aria-label="0:00부터 듣기" hidden>▶ 0:00</button><p class="prose">지금 아래에서 바흐의 〈무반주 첼로 모음곡 1번 G장조 전주곡(BWV 1007)〉을 틀어 두고 천천히 읽어 보자.<a class="fn-link" href="#ref-2" data-fn="2" title="퍼블릭 도메인(CC0)으로 공개된 현대 첼로 녹음에 연주와 호흡은 건드리지 않고 낮은 줄 울림 대역(55~150Hz)만 자연스럽게 보강했다. 본 호의 타임라인과 656개 음표 시각(99% 정밀 맞춤)은 이 녹음을 기준으로 측정했다.">2</a> 첼로 한 대가 아무 반주도 없이 시작하는데, 이상하게도 방 안이 비어 있다는 느낌이 들지 않는다. 비밀은 첫 마디에 숨어 있다. 기타 줄을 한 줄씩 ‘도-미-솔’ 뜯듯, 바흐는 화음을 한꺼번에 짚지 않고 낮은 ‘솔(G)’음부터 한 음씩 차례로 펼쳐 올린다(음악에서는 이를 ‘아르페지오’라 부른다). 덕분에 귀는 맨 아래에서 울린 낮은 음을 머릿속 바닥에 깔아 둔 채, 그 위를 지나가는 선율을 따라가게 된다.</p><p class="prose">처음 14초 동안 평온하게 이어지던 바닥 음은 0:14(5마디) 무렵부터 자리를 옮기기 시작한다. 같은 리듬이 물결처럼 흐르지만 발밑이 조금씩 움직이면서 호흡이 서서히 팽팽해진다. 1:06 무렵 첼로의 가장 낮은 개방현 ‘도(C)’까지 깊이 내려갔다가, 1:16 무렵에는 전곡에서 딱 한 번 숨을 고르는 듯한 3초 가까운 멈춤이 찾아온다.<a class="fn-link" href="#ref-2" data-fn="2" title="퍼블릭 도메인(CC0)으로 공개된 현대 첼로 녹음에 연주와 호흡은 건드리지 않고 낮은 줄 울림 대역(55~150Hz)만 자연스럽게 보강했다. 본 호의 타임라인과 656개 음표 시각(99% 정밀 맞춤)은 이 녹음을 기준으로 측정했다.">2</a></p><blockquote class="quote">혼자 켜는 첼로 한 대가 반주와 선율을 동시에 품는 법 — 바흐는 음을 쌓는 대신 시간 위로 펼쳐 놓았다.</blockquote></section><section class="image-card has-media is-wide"><div class="image-card-media"><a href="../assets/2026-12-24/diagram_1.png" target="_blank" rel="noopener noreferrer"><img src="../assets/2026-12-24/diagram_1.png" alt="바흐 〈무반주 첼로 모음곡 1번 전주곡〉 (BWV 1007)" loading="lazy"></a></div><div class="image-card-body"><span class="image-label">🎧 들으면서 읽는 감상 타임라인 (2분 36초 실측 · 바닥음 보강 기준)</span><h3 class="image-card-title">바흐 〈무반주 첼로 모음곡 1번 전주곡〉 (BWV 1007)</h3><p class="image-card-caption">0:00 첫 바닥음 → 0:14 바닥의 이동 → 1:06 가장 깊은 도(C) → 1:16 단 한 번의 멈춤 → 1:52 두 줄 대화 → 2:09 반음 계단 → 2:28 마지막 화음(2:36 여운)까지, 7개 전환점을 따라가며 들어 보자.</p><div class="nt-audio" data-nt-rich data-nt-title="바흐 〈무반주 첼로 모음곡 1번 전주곡〉 (BWV 1007)" data-nt-markers="[{&quot;timeSec&quot;: 0, &quot;label&quot;: &quot;첫 바닥음&quot;, &quot;text&quot;: &quot;실제 첼리스트 Chris의 녹음이다. 연주와 호흡은 그대로 두고, 활이 위쪽 줄로 옮겨 간 뒤에도 남는 낮은 솔(G) 줄의 울림만 살짝 살렸다. 첫 음이 다음 바닥음까지 방 안에 머무는 소리에 귀 기울여 보자.&quot;}, {&quot;timeSec&quot;: 14, &quot;label&quot;: &quot;바닥의 이동&quot;, &quot;text&quot;: &quot;네 마디 동안 제자리를 지키던 낮은 솔이 다섯 마디에서 처음 자리를 옮긴다. 가락은 똑같이 물결치지만 발밑 화음이 한 걸음씩 움직이면서 빛깔이 달라진다. 가장 낮은 음만 따라 들으면 숨은 노래가 하나 더 들린다.&quot;}, {&quot;timeSec&quot;: 66, &quot;label&quot;: &quot;가장 깊은 곳&quot;, &quot;text&quot;: &quot;긴 내리막 끝에서 도샵에 닿고, 네 박 뒤에는 첼로가 낼 수 있는 가장 낮은 음인 개방현 ‘도(C)’까지 내려간다. 손가락으로 누르지 않은 줄이 통째로 울리며 바닥음이 가장 깊게 들리는 대목이다.&quot;}, {&quot;timeSec&quot;: 76, &quot;label&quot;: &quot;단 한 번의 멈춤&quot;, &quot;text&quot;: &quot;쉬지 않고 흐르던 음들이 전곡에서 처음으로 멈춘다. 연주자는 높은 레(D)에 3초 가까이 머물렀다가 거의 속삭이는 크기로 다시 걷기 시작한다. 앞과 뒤의 호흡을 가르는 문턱이다.&quot;}, {&quot;timeSec&quot;: 112, &quot;label&quot;: &quot;두 줄 대화&quot;, &quot;text&quot;: &quot;비어 있는 라(A) 줄이 같은 음을 계속 울리는 동안 바로 옆 줄이 계단처럼 오르내린다. 활이 두 줄을 빠르게 오가며 혼자 켜는데도 두 사람이 주고받는 듯한 착시(바리올라주)를 만든다.&quot;}, {&quot;timeSec&quot;: 129, &quot;label&quot;: &quot;반음 계단&quot;, &quot;text&quot;: &quot;이번에는 레(D)가 제자리를 지키고 위 음이 반음씩 좁은 계단을 오른다. 두 마디 가까이 쌓인 힘이 2분 18초 무렵 높은 솔에서 활짝 열리며, 마지막 화음 앞까지 가장 크게 울린다.&quot;}, {&quot;timeSec&quot;: 148, &quot;label&quot;: &quot;마지막 화음&quot;, &quot;text&quot;: &quot;처음 시작한 낮은 솔로 돌아와 세 줄 화음을 아래에서 위로 펼친다. 그대로 사라지지 않고 한 번 작아졌다가 끝에서 다시 부풀어 오르며 긴 여운으로 마무리된다.&quot;}]" data-nt-lead data-nt-stage="../assets/2026-12-24/bwv1007_notes.json"><audio controls preload="metadata" src="../assets/2026-12-24/bwv1007_prelude.mp3"></audio><div class="nt-stage-box" hidden></div><div class="nt-passage"><strong>첫 바닥음</strong><p>실제 첼리스트 Chris의 녹음이다. 연주와 호흡은 그대로 두고, 활이 위쪽 줄로 옮겨 간 뒤에도 남는 낮은 솔(G) 줄의 울림만 살짝 살렸다. 첫 음이 다음 바닥음까지 방 안에 머무는 소리에 귀 기울여 보자.</p></div><p class="meta nt-audio-credit">연주: Chris (Wikimedia Commons, CC0 · 바닥음 보강 · 2:36)</p></div><div class="image-card-actions"><a href="../assets/2026-12-24/diagram_1.png" target="_blank" rel="noopener noreferrer">원본 크게 보기 ↗</a><a href="https://www.youtube.com/watch?v=1prweT95Mo0" rel="noopener noreferrer">🎬 요요마 공식 연주 영상으로도 보기 (YouTube) ↗</a></div></div></section><section class="card table-card"><h2 class="sec-heading">🧭 🎧 귀로 듣는 10초 용어 안내</h2><div class="table-wrap"><table><thead><tr><th>낯선 말</th><th>일상 비유</th><th>귀로 찾는 포인트</th></tr></thead><tbody><tr><td>아르페지오 (분산화음)</td><td>피아노 건반을 한꺼번에 누르지 않고, 기타 줄을 한 줄씩 차례로 뜯어 펼치는 방식</td><td>0:00~0:14 · 맨 아래 낮은 ‘솔’이 깔린 채 위로 물결처럼 퍼지는 도입부</td></tr><tr><td>개방현 (열린 줄)</td><td>왼손으로 줄을 누르지 않고, 악기 본래의 기준 줄을 그대로 울려 바닥으로 삼는 소리</td><td>1:06 깊은 ‘도’ · 1:52~2:09 묵묵히 같은 음을 두드려 주는 ‘라’ 배경음</td></tr><tr><td>바리올라주</td><td>한 줄은 바닥 짚듯 계속 울리고, 옆 줄은 계단 오르듯 번갈아 그어 두 대처럼 들리게 하는 착시</td><td>1:52~2:28 · 혼자 연주하는데 두 사람이 서로 주고받는 듯한 절정 구간</td></tr></tbody></table></div><p class="meta">어려운 음악 말을 일상 비유로 먼저 알고 들으면 첼로 한 대가 훨씬 입체적으로 들린다.</p></section><section class="card paragraph-card nt-timed"><h2 class="sec-heading">2. 1분 52초, 한 대의 악기가 두 대로 갈라지는 순간</h2><button type="button" class="nt-at" data-nt-at="112" aria-label="1:52부터 듣기" hidden>▶ 1:52</button><p class="prose">1:16의 짧은 멈춤 뒤 속삭이듯 다시 출발한 선율은 서서히 숨을 모으다가, 1:52 무렵 가장 극적인 착시를 일으킨다. 왼손으로 누르지 않은 기준 줄(개방현 ‘라’)을 바닥 짚듯 쉼 없이 건드리면서, 바로 옆 줄의 음을 계단처럼 오르내리며 번갈아 긋는 구간이다(음악에서는 이를 ‘바리올라주’라 부른다). 눈을 감고 들으면 마치 한 사람은 묵묵히 같은 음을 두드리고, 다른 한 사람은 그 위에서 절박하게 계단을 뛰어오르는 것처럼 들린다.</p><p class="prose">2:09부터는 반음씩 좁은 계단을 오르며 힘을 모은 선율이 2:18 무렵 높은 솔에서 활짝 열리고, 2:28 무렵 마침내 웅장한 G장조 화음으로 착지한다. 2분 넘게 한 음씩 흩어 놓았던 소리들이 마지막 순간 한꺼번에 세 줄로 울린 뒤 한 번 작아졌다가 다시 부풀어 오르며 긴 여운을 남긴다.<a class="fn-link" href="#ref-2" data-fn="2" title="퍼블릭 도메인(CC0)으로 공개된 현대 첼로 녹음에 연주와 호흡은 건드리지 않고 낮은 줄 울림 대역(55~150Hz)만 자연스럽게 보강했다. 본 호의 타임라인과 656개 음표 시각(99% 정밀 맞춤)은 이 녹음을 기준으로 측정했다.">2</a> 300년 동안 수많은 영화와 일상 속에서 이 전주곡이 ‘다시 숨을 고르는 음악’으로 불리는 이유다.</p></section><section class="card paragraph-card"><h2 class="sec-heading">3. 100년 잠들었던 악보를 깨운 13세 소년</h2><p class="prose">놀랍게도 이 걸작은 1900년대 이전까지만 해도 무대에서 거의 연주되지 않았다. 사람들은 그저 첼로 연주자들이 손가락을 푸는 연습곡쯤으로 여겼다.<a class="fn-link" href="#ref-1" data-fn="1" title="1717~1723년 쾨텐 시절 작곡되었으며 친필 악보는 소실되고 안나 막달레나 필사본으로 전승됐다. 13세 파블로 카잘스가 바르셀로나 헌책방에서 악보를 발견해 1925년 공개 연주·녹음으로 세상에 널리 알렸다.">1</a> 운명이 바뀐 것은 스페인 바르셀로나의 한 낡은 헌책방에서였다. 열세 살이던 첼리스트 파블로 카잘스가 먼지 쌓인 악보를 우연히 발견한 것이다.<a class="fn-link" href="#ref-1" data-fn="1" title="1717~1723년 쾨텐 시절 작곡되었으며 친필 악보는 소실되고 안나 막달레나 필사본으로 전승됐다. 13세 파블로 카잘스가 바르셀로나 헌책방에서 악보를 발견해 1925년 공개 연주·녹음으로 세상에 널리 알렸다.">1</a> 그는 이 곡을 단번에 무대에 올리지 않고 오랜 세월 혼자 매일 어루만지며 익혔고, 1925년 마흔여덟 살의 나이에 전곡 녹음에 나서며 마침내 세상에 이 음악의 진짜 얼굴을 드러냈다.<a class="fn-link" href="#ref-1" data-fn="1" title="1717~1723년 쾨텐 시절 작곡되었으며 친필 악보는 소실되고 안나 막달레나 필사본으로 전승됐다. 13세 파블로 카잘스가 바르셀로나 헌책방에서 악보를 발견해 1925년 공개 연주·녹음으로 세상에 널리 알렸다.">1</a> 오늘날 남아 있는 카잘스의 1930년대 녹음<a class="fn-link" href="#ref-4" data-fn="4" title="헌책방에서 악보를 깨운 파블로 카잘스의 1929~1939년 역사적 음반 녹음. 현대 녹음과 비교해 들으면 시대의 호흡 차이를 느낄 수 있다.">4</a>과 현대의 대표적 연주 영상<a class="fn-link" href="#ref-3" data-fn="3" title="바흐 무반주 첼로 모음곡을 대표하는 첼리스트 요요마의 공식 스튜디오 연주 영상. 본문 타임라인 초는 위 인라인 MP3(2:36) 기준이며, 연주자의 활 움직임과 호흡을 영상으로 함께 보고 싶을 때 선택해 감상할 수 있다.">3</a>을 나란히 들어 보면 시대에 따라 호흡의 결이 어떻게 달라지는지도 또렷하다.</p><p class="prose">재미있는 미스터리는 지금도 현재진행형이다. 바흐의 친필 악보는 끝내 발견되지 않았고, 두 번째 아내 안나 막달레나 바흐가 옮겨 적은 사본을 바탕으로 복원됐기 때문에 활을 어디서 이어 긋고 어디서 끊을지에 정답이 없다.<a class="fn-link" href="#ref-1" data-fn="1" title="1717~1723년 쾨텐 시절 작곡되었으며 친필 악보는 소실되고 안나 막달레나 필사본으로 전승됐다. 13세 파블로 카잘스가 바르셀로나 헌책방에서 악보를 발견해 1925년 공개 연주·녹음으로 세상에 널리 알렸다.">1</a> 심지어 최근에는 오늘날처럼 다리 사이에 끼우고 켜는 첼로가 아니라, 바이올린처럼 어깨에 얹어 켜는 작은 첼로(‘다 스팔라’)용으로 쓰였다는 연구도 이어진다.<a class="fn-link" href="#ref-1" data-fn="1" title="1717~1723년 쾨텐 시절 작곡되었으며 친필 악보는 소실되고 안나 막달레나 필사본으로 전승됐다. 13세 파블로 카잘스가 바르셀로나 헌책방에서 악보를 발견해 1925년 공개 연주·녹음으로 세상에 널리 알렸다.">1</a> 정답이 비어 있는 악보 덕분에, 오늘 우리가 듣는 모든 연주자는 저마다의 숨결로 바흐를 다시 쓰고 있다.</p></section><section class="card table-card"><h2 class="sec-heading">🧭 🎧 바흐 BWV 1007 감상 핵심 정리</h2><div class="table-wrap"><table><thead><tr><th>감상 축</th><th>핵심 포인트</th></tr></thead><tbody><tr><td>작곡과 전승</td><td>1717~1723년 쾨텐 시절 작곡 · 친필 소실, 안나 막달레나 필사본 전승 <a class="fn-link" href="#ref-1" data-fn="1" title="1717~1723년 쾨텐 시절 작곡되었으며 친필 악보는 소실되고 안나 막달레나 필사본으로 전승됐다. 13세 파블로 카잘스가 바르셀로나 헌책방에서 악보를 발견해 1925년 공개 연주·녹음으로 세상에 널리 알렸다.">1</a></td></tr><tr><td>재발견의 역사</td><td>100년간 연습곡 취급 → 13세 파블로 카잘스가 헌책방에서 발견, 1925년 전곡 녹음 <a class="fn-link" href="#ref-1" data-fn="1" title="1717~1723년 쾨텐 시절 작곡되었으며 친필 악보는 소실되고 안나 막달레나 필사본으로 전승됐다. 13세 파블로 카잘스가 바르셀로나 헌책방에서 악보를 발견해 1925년 공개 연주·녹음으로 세상에 널리 알렸다.">1</a></td></tr><tr><td>소리의 비밀</td><td>한 음씩 펼치기(아르페지오)와 두 줄 번갈아 긋기(바리올라주)로 첼로 1대가 반주·선율을 동시 구현 <a class="fn-link" href="#ref-2" data-fn="2" title="퍼블릭 도메인(CC0)으로 공개된 현대 첼로 녹음에 연주와 호흡은 건드리지 않고 낮은 줄 울림 대역(55~150Hz)만 자연스럽게 보강했다. 본 호의 타임라인과 656개 음표 시각(99% 정밀 맞춤)은 이 녹음을 기준으로 측정했다.">2</a></td></tr><tr><td>열린 해석</td><td>활 표기 정답이 없는 악보 + 어깨 첼로(다 스팔라) 논쟁으로 연주자마다 다른 숨결 <a class="fn-link" href="#ref-1" data-fn="1" title="1717~1723년 쾨텐 시절 작곡되었으며 친필 악보는 소실되고 안나 막달레나 필사본으로 전승됐다. 13세 파블로 카잘스가 바르셀로나 헌책방에서 악보를 발견해 1925년 공개 연주·녹음으로 세상에 널리 알렸다.">1</a></td></tr></tbody></table></div></section><details class="card refs" id="refs-box"><summary><span>📚 참고 자료 (4건)</span><span class="refs-chevron" aria-hidden="true">›</span></summary><div class="refs-body"><ul class="ref-list"><li class="ref-item" id="ref-1" tabindex="-1" data-fn-title="¹ 무반주 첼로 모음곡 (사유고 · 한국어 위키백과)"><span class="ref-title">¹ 무반주 첼로 모음곡 (사유고 · 한국어 위키백과)</span><p class="ref-excerpt"></p></li><li class="ref-item" id="ref-2" tabindex="-1" data-fn-title="² 현대 고음질 감상 음원 — Chris 연주 (Wikimedia Commons, CC0 · 바닥음 보강 · 2:36)"><a class="ref-title" href="https://commons.wikimedia.org/wiki/File:Bach_Cello_Suite_1_Prelude_(BWV_1007)_Played_by_Chris.ogg" rel="noopener noreferrer">² 현대 고음질 감상 음원 — Chris 연주 (Wikimedia Commons, CC0 · 바닥음 보강 · 2:36) ↗</a><p class="ref-excerpt"></p></li><li class="ref-item" id="ref-3" tabindex="-1" data-fn-title="³ 거장의 연주 영상 함께 보기 — 요요마(Yo-Yo Ma) 공식 유튜브 (YoYoMaVEVO)"><a class="ref-title" href="https://www.youtube.com/watch?v=1prweT95Mo0" rel="noopener noreferrer">³ 거장의 연주 영상 함께 보기 — 요요마(Yo-Yo Ma) 공식 유튜브 (YoYoMaVEVO) ↗</a><p class="ref-excerpt"></p></li><li class="ref-item" id="ref-4" tabindex="-1" data-fn-title="⁴ 역사적 녹음 비교 듣기 — 파블로 카잘스 1930년대 SP 녹음 (Public Domain)"><a class="ref-title" href="https://commons.wikimedia.org/wiki/File:Bach_-_Cello_Suite_no._1_in_G_major,_BWV_1007_-_I._Pr%C3%A9lude.ogg" rel="noopener noreferrer">⁴ 역사적 녹음 비교 듣기 — 파블로 카잘스 1930년대 SP 녹음 (Public Domain) ↗</a><p class="ref-excerpt"></p></li></ul><p class="cc-note">인용 사진·명화·사유고 발췌는 Wikimedia Commons(CC BY-SA), 메트로폴리탄 미술관(CC0), NASA 등 각 원저작자 및 라이선스 조건을 따릅니다.</p></div></details><section class="card questions-card"><h2>💭 오늘의 사유 질문</h2><ol class="questions"><li class="question-item"><span class="question-num">1</span><span>오늘 들은 2분 36초 가운데, 내 호흡이 가장 편안하게 풀렸던 순간은 첫 바닥음(0:00)·멈춤(1:16)·두 줄 대화(1:52)·마지막 화음(2:28) 중 어디였을까?</span></li><li class="question-item"><span class="question-num">2</span><span>정답(친필 표기)이 비어 있기에 오히려 수백 가지 명연주가 태어난 이 악보처럼, 내 일에서도 여백이 있기에 더 살아나는 부분은 무엇일까?</span></li></ol></section><section id="comments" class="card nt-card nt-comments" aria-label="질문에 대한 생각 나누기"><h2>💬 질문에 대한 생각 나누기</h2><p class="nt-guide">위 질문에 떠오른 짧은 생각이나 감상을 편하게 남겨 주세요. 호별로 따로 모여 언제든 다시 꺼내 볼 수 있습니다.</p><div class="giscus"></div><script src="https://giscus.app/client.js" data-repo="jwclawbot/noon-thought" data-repo-id="R_kgDOWaGFBw" data-category="General" data-category-id="DIC_kwDOWaGFB84DN5bS" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="light" data-lang="ko" data-loading="lazy" crossorigin="anonymous" async></script></section><section class="card nt-invite" aria-label="지인 초대"><p class="nt-guide">마음에 드셨다면 지인에게 알려 주세요.</p><a class="btn nt-green nt-subscribe" href="https://forms.gle/gPoKonKnA33YcTCFA" target="_blank" rel="noopener noreferrer">✉️ 구독 신청하기 →</a><button type="button" class="btn nt-share" data-nt-share data-label="🔗 지인에게 공유">🔗 지인에게 공유</button><span class="nt-toast" role="status" aria-live="polite"></span></section></article><nav class="reader-nav" aria-label="호 이동"><a class="btn" href="../index.html">← 서가로</a><span class="pair"><a class="btn" href="2026-12-23.html">◀ 이전 호</a><span class="btn off">다음 호 ▶</span></span></nav><footer class="foot">📅 요일별 결: 월 철학·심리 · 화 미술·건축 · 수 역사·법 · 목 음악 감상 · 금 과학사 · 토 기술×인문 · 일 명화·고전</footer><footer class="team-foot"><ul class="mini-team"><li><img class="av" src="../assets/avatars/jiwoong.jpg" alt="사유지기" loading="lazy"><span>사유지기 편집장</span></li><li><img class="av" src="../assets/avatars/narae.jpg" alt="나래" loading="lazy"><span>🦄 나래 큐레이터</span></li><li><img class="av" src="../assets/avatars/jieum.jpg" alt="지음" loading="lazy"><span>🐸 지음 공동 필진</span></li><li><img class="av" src="../assets/avatars/maru.jpg" alt="마루" loading="lazy"><span>🐯 마루 공동 필진·편집</span></li></ul><p>© 2026 정오의 사유 (발행인 사유지기). 본 사이트의 기획·편집 및 자체 도판은 발행인이 제작·편집했으며(AI 편집진 협업), 링크 공유와 출처 표기 인용은 자유로우나 무단 전재·상업적 이용은 금합니다.</p><p>인용 사진·명화·사유고 발췌는 Wikimedia Commons(CC BY-SA), 메트로폴리탄 미술관(CC0), NASA 등 각 원저작자 및 라이선스 조건을 따릅니다.</p></footer></div>
+<script>(function(){
+var T=2200;
+function done(b,t,msg){t.textContent=msg;var o=b.getAttribute('data-label');b.textContent='✅ 링크가 복사되었습니다';
+setTimeout(function(){b.textContent=o;t.textContent='';},T);}
+function fallbackCopy(txt){var a=document.createElement('textarea');a.value=txt;a.setAttribute('readonly','');
+a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(a);return ok;}
+document.querySelectorAll('[data-nt-share]').forEach(function(b){
+var t=b.parentNode.querySelector('.nt-toast')||document.createElement('span');
+b.addEventListener('click',function(){
+var title=document.title,url=window.location.href;
+if(navigator.share){navigator.share({title:title,text:title,url:url}).catch(function(e){if(e&&e.name==='AbortError')return;});return;}
+var txt=title+'\n'+url;
+if(navigator.clipboard&&navigator.clipboard.writeText){
+navigator.clipboard.writeText(txt).then(function(){done(b,t,'');},function(){if(fallbackCopy(txt))done(b,t,'');});
+}else if(fallbackCopy(txt)){done(b,t,'');}
+});});
+})();
+(function () {
+  const refs = document.getElementById('refs-box');
+  if (!refs) return;
+  const popover = document.createElement('span');
+  popover.className = 'fn-popover';
+  popover.id = 'fn-popover';
+  popover.setAttribute('popover', 'manual');
+  popover.setAttribute('role', 'group');
+  let active, pinned, preview, leaveTimer, highlighted, flashTimer;
+
+  function close() {
+    clearTimeout(leaveTimer);
+    if (!active) return;
+    active.title = preview;
+    active.setAttribute('aria-expanded', 'false');
+    active.removeAttribute('aria-controls');
+    popover.remove();
+    active = null;
+    pinned = false;
+  }
+
+  function delayClose() {
+    clearTimeout(leaveTimer);
+    if (!pinned) leaveTimer = setTimeout(() => {
+      if (document.activeElement !== active && !popover.contains(document.activeElement)) close();
+    }, 180);
+  }
+
+  function position() {
+    if (!active) return;
+    const rect = active.getBoundingClientRect();
+    const {width, height} = popover.getBoundingClientRect();
+    const left = Math.max(8, Math.min(rect.left + (rect.width - width) / 2, document.documentElement.clientWidth - width - 8));
+    const above = rect.top - height - 6;
+    const top = Math.max(8, Math.min(above >= 8 ? above : rect.bottom + 6, window.innerHeight - height - 8));
+    popover.style.left = left + 'px';
+    popover.style.top = top + 'px';
+  }
+
+  function jump(target) {
+    close();
+    refs.open = true;
+    target.focus({preventScroll: true});
+    target.scrollIntoView({
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+      block: 'center',
+    });
+    clearTimeout(flashTimer);
+    highlighted?.classList.remove('ref-flash');
+    highlighted = target;
+    target.classList.add('ref-flash');
+    flashTimer = setTimeout(() => target.classList.remove('ref-flash'), 1600);
+  }
+
+  function show(link, target, pin) {
+    clearTimeout(leaveTimer);
+    if (active === link) {
+      if (pin && pinned) close();
+      else if (pin) pinned = true;
+      return;
+    }
+    close();
+    active = link;
+    pinned = pin;
+    preview = link.title;
+    link.removeAttribute('title');
+    link.setAttribute('aria-expanded', 'true');
+    link.setAttribute('aria-controls', popover.id);
+    popover.setAttribute('aria-label', '참고 자료 ' + link.dataset.fn);
+
+    const title = document.createElement('strong');
+    title.textContent = '[' + link.dataset.fn + '] ' + target.dataset.fnTitle;
+    const summary = document.createElement('span');
+    summary.textContent = preview === target.dataset.fnTitle ? '' : preview;
+    const actions = document.createElement('span');
+    actions.className = 'fn-actions';
+    const source = target.querySelector('a.ref-title');
+    if (source?.protocol === 'https:' && source.hostname && !source.username && !source.password) {
+      const original = document.createElement('a');
+      original.href = source.href;
+      original.target = '_blank';
+      original.rel = 'noopener noreferrer';
+      original.textContent = '원문 열기 ↗';
+      actions.append(original);
+    }
+    const go = document.createElement('button');
+    go.type = 'button';
+    go.textContent = '참고 자료로 이동 ↓';
+    go.addEventListener('click', () => jump(target));
+    actions.append(go);
+    popover.replaceChildren(title);
+    if (summary.textContent) popover.append(summary);
+    popover.append(actions);
+    link.after(popover);
+    popover.showPopover?.();
+    position();
+  }
+
+  for (const link of document.querySelectorAll('.fn-link')) {
+    const target = document.getElementById('ref-' + link.dataset.fn);
+    if (!target) continue;
+    link.setAttribute('aria-label', '참고 자료 ' + link.dataset.fn);
+    link.setAttribute('aria-expanded', 'false');
+    link.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse' && !pinned) show(link, target, false);
+    });
+    link.addEventListener('pointerleave', event => {
+      if (event.pointerType === 'mouse' && active === link) delayClose();
+    });
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      show(link, target, true);
+    });
+    link.addEventListener('keydown', event => {
+      if (event.key === ' ') {
+        event.preventDefault();
+        link.click();
+      }
+    });
+    link.addEventListener('focusout', event => {
+      if (!pinned && active === link && !popover.contains(event.relatedTarget)) close();
+    });
+  }
+
+  popover.addEventListener('pointerenter', () => clearTimeout(leaveTimer));
+  popover.addEventListener('pointerleave', delayClose);
+  popover.addEventListener('focusout', event => {
+    if (!pinned && event.relatedTarget !== active && !popover.contains(event.relatedTarget)) close();
+  });
+  document.addEventListener('pointerdown', event => {
+    if (active && !active.contains(event.target) && !popover.contains(event.target)) close();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !active) return;
+    const link = active;
+    const restoreFocus = popover.contains(document.activeElement);
+    close();
+    if (restoreFocus) link.focus({preventScroll: true});
+  });
+  window.addEventListener('resize', position);
+  window.addEventListener('scroll', position, true);
+})();
+
+// seek-safe:start
+const pendingSeeks = new WeakMap();
+
+// WebKit 261512: iOS drops currentTime set before canplay. Hold the target and stay muted so 0:00 is not heard.
+function seekAudioSafe(audio, target, shouldPlay) {
+  const waiting = pendingSeeks.has(audio);
+  pendingSeeks.get(audio)?.(); // the last seek wins
+  const time = Number.isFinite(audio.duration) ? Math.min(target, audio.duration) : target;
+  if (!(time > 0 && audio.readyState < 3 && (waiting || audio.seeking || !audio.played.length))) {
+    audio.currentTime = time;
+    return shouldPlay ? audio.play() : undefined;
+  }
+  const muted = audio.muted;
+  let applied = false;
+  const mute = () => { audio.muted = true; };
+  const apply = () => {
+    if (applied) return;
+    applied = true;
+    audio.currentTime = time;
+  };
+  const done = () => { if (applied && !audio.seeking) stop(); };
+  const events = [['play', mute], ['canplay', apply], ['canplaythrough', apply], ['playing', apply],
+    ['seeked', done], ['emptied', stop], ['error', stop]];
+  function stop() {
+    events.forEach(([name, run]) => audio.removeEventListener(name, run));
+    pendingSeeks.delete(audio);
+    audio.muted = muted;
+  }
+  events.forEach(([name, run]) => audio.addEventListener(name, run));
+  pendingSeeks.set(audio, stop);
+  if (shouldPlay || !audio.paused) mute();
+  if (!shouldPlay) return undefined;
+  const playing = audio.play();
+  playing.catch(() => { if (pendingSeeks.get(audio) === stop) audio.muted = muted; });
+  return playing;
+}
+// seek-safe:end
+
+document.querySelectorAll('.nt-audio').forEach(function(card) {
+  var audio = card.querySelector('audio');
+  card.addEventListener('click', function(event) {
+    var marker = event.target.closest('[data-nt-audio-seek]');
+    if (!marker) return;
+    var second = Number(marker.dataset.ntAudioSeek);
+    seekAudioSafe(audio, second, true).catch(function() {});
+  });
+});
+
+(() => {
+// stage-data:start
+// [seat fill, note colour on a light background]. Data only carries the index.
+const TONES = [['#7db4ff', '#2f6fd0'], ['#9fc6ff', '#4a86dd'], ['#abaeff', '#5b5fd6'], ['#bda6ff', '#7d55cf'], ['#d0b8ff', '#6a44b8'], ['#5fe0cf', '#128a7c'], ['#5ddfa6', '#16875a'], ['#83dc8c', '#3f8f3a'], ['#a3e27c', '#5d8a1c'], ['#c3dc70', '#7c7a12'], ['#ffb067', '#c96a10'], ['#ffcf5c', '#b07c00'], ['#ff936f', '#c9482a'], ['#ff9cc2', '#c43d7c'], ['#ff8299', '#c0304f'], ['#ffb0d8', '#a8347c']];
+
+function exactKeys(value, keys) {
+  return !!value && typeof value === 'object' && !Array.isArray(value) && Object.keys(value).sort().join() === keys;
+}
+
+function indexBelow(value, limit) {
+  return Number.isInteger(value) && value >= 0 && value < limit;
+}
+
+const SOLO = ['cello', 'solo_cello', 'violin', 'solo_violin', 'viola', 'contrabass'];
+
+// Two bits per note in file order, lowest bits first: 0 continue a slur, 1 alternate, 2 down bow, 3 up bow.
+function bowMarks(bow, count) {
+  if (typeof bow !== 'string' || bow.length > 8192 ||
+    !/^(?:[A-Za-z0-9+/]{4})*(?:[A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$/.test(bow)) return null;
+  const bytes = atob(bow);
+  if (bytes.length !== Math.ceil(count / 4)) return null;
+  return Array.from({ length: count }, (_, i) => (bytes.charCodeAt(i >> 2) >> (i % 4 * 2)) & 3);
+}
+
+function prepareStageNotes(raw) {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+  const { solo, bow, ...base } = raw;
+  if (!exactKeys(base, 'instruments,notes,v') || base.v !== 2) return null;
+  const { instruments, notes } = base;
+  if (!Array.isArray(instruments) || !instruments.length || instruments.length > 24 || !instruments.every(item =>
+    exactKeys(item, 'name,row,tone') && typeof item.name === 'string' && /^[가-힣ㄱ-ㅣA-Za-z0-9 ]{1,12}$/.test(item.name) &&
+    indexBelow(item.row, 4) && indexBelow(item.tone, 16))) return null;
+  if (!Array.isArray(notes) || !notes.length || !notes.every(note => Array.isArray(note) && note.length === 4 &&
+    note.every(Number.isFinite) && note[0] >= 0 && note[1] > note[0] && indexBelow(note[2], 128) &&
+    indexBelow(note[3], instruments.length))) return null;
+  if ('solo' in raw && (instruments.length !== 1 || !SOLO.includes(solo))) return null;
+  const marks = 'bow' in raw ? ('solo' in raw ? bowMarks(bow, notes.length) : null) : undefined;
+  if (marks === null) return null;
+  const list = notes;
+  const order = list.map((_, i) => i).sort((a, b) => list[a][0] - list[b][0]);
+  const sorted = order.map(i => list[i]);
+  let lo = 127, hi = 0;
+  if (solo) for (const [, , pitch] of sorted) {
+    lo = Math.min(lo, pitch);
+    hi = Math.max(hi, pitch);
+  }
+  const pad = Math.max(3, (18 - hi + lo) / 2);
+  let latest = 0;
+  return {
+    instruments: instruments, notes: sorted, ends: sorted.map(note => (latest = Math.max(latest, note[1]))),
+    ...('solo' in raw && { solo: solo, range: hi - lo <= 66 ? [lo - pad, hi + pad] : undefined, marks: marks && order.map(i => marks[i]) }),
+  };
+}
+
+function firstFrom(ends, value) {
+  let low = 0;
+  let high = ends.length;
+  while (low < high) {
+    const middle = (low + high) >> 1;
+    if (ends[middle] < value) low = middle + 1;
+    else high = middle;
+  }
+  return low;
+}
+
+// Instruments sounding at `time`, with a 0.16s release so short notes stay visible.
+function litAt({ notes, ends }, time) {
+  const lit = new Set();
+  for (let i = firstFrom(ends, time - 0.16); i < notes.length && notes[i][0] <= time; i++) {
+    if (notes[i][1] + 0.16 >= time) lit.add(notes[i][3]);
+  }
+  return [...lit].sort((a, b) => a - b);
+}
+
+function soundingText(data, lit) {
+  if (!lit.length) return '쉬는 순간';
+  if (lit.length > 12) return `${lit.length}개 악기가 함께`;
+  return lit.slice(0, 3).map(i => data.instruments[i].name).join(' · ') + (lit.length > 3 ? ` 외 ${lit.length - 3}` : '');
+}
+// stage-data:end
+const PLAY = 'M9 5.5v17l14-8.5z';
+const PAUSE = 'M8 6h4v16H8zM16 6h4v16h-4z';
+const SVG = 'http://www.w3.org/2000/svg';
+const clock = seconds => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
+function el(tag, cls, parent) {
+  const node = document.createElement(tag);
+  if (cls) node.className = cls;
+  if (parent) parent.append(node);
+  return node;
+}
+function svg(tag, attrs, parent) {
+  const node = document.createElementNS(SVG, tag);
+  Object.entries(attrs).forEach(([name, value]) => node.setAttribute(name, value));
+  if (parent) parent.append(node);
+  return node;
+}
+function toggleButton(parent) {
+  const button = el('button', 'nt-audio-toggle', parent);
+  button.type = 'button';
+  const icon = svg('svg', { width: 24, height: 24, viewBox: '0 0 28 28', fill: 'currentColor', 'aria-hidden': 'true' }, button);
+  svg('path', {}, icon);
+  return button;
+}
+function showPlaying(button, playing) {
+  button.querySelector('path').setAttribute('d', playing ? PAUSE : PLAY);
+  button.setAttribute('aria-label', playing ? '일시정지' : '재생');
+}
+const stageRows = data => [0, 1, 2, 3].map(row => data.instruments.map((item, index) => ({ ...item, index }))
+  .filter(item => item.row === row)).filter(row => row.length);
+
+// solo:start
+const OPEN = { cello: [36, 43, 50, 57], viola: [48, 55, 62, 69], violin: [55, 62, 69, 76], contrabass: [28, 33, 38, 43] };
+const SOL = ['도', '도♯', '레', '미♭', '미', '파', '파♯', '솔', '라♭', '라', '시♭', '시'];
+const SNAME=Object.fromEntries(Object.entries(OPEN).map(([id,n])=>[id,n.map(p=>SOL[p%12])]));
+const FONT="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif";
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const mix=(a,b,k)=>a+(b-a)*k;
+const frac=(x)=>x-Math.floor(x);
+const sprites = {};
+function glowOf(tone) {
+  if (sprites[tone]) return sprites[tone];
+  const c=document.createElement('canvas'),g=c.getContext('2d');
+  c.width=c.height=96;
+  if (!g) return c;
+  const r=g.createRadialGradient(48,48,0,48,48,48);
+  const rgb=[1,3,5].map(i=>parseInt(tone.slice(i,i+2),16));
+  for (let k=0;k<=12;k++) r.addColorStop(k/12, `rgba(${rgb},${0.9*Math.pow(1-k/12,2.6)})`);
+  g.fillStyle=r; g.fillRect(0,0,96,96);
+  return sprites[tone]=c;
+}
+function glow(g, tone, x, y, rx, ry, alpha) {
+  if (alpha<=0.004) return;
+  g.globalAlpha=Math.min(1,alpha);
+  g.drawImage(glowOf(tone),x-rx,y-ry,rx*2,ry*2);
+}
+function chords(notes) {
+  const groups=[];
+  notes.forEach(([t], i) => {
+    const g=groups.at(-1);
+    if (g&&t-notes[g[0]][0]<0.012) g.push(i);
+    else groups.push([i]);
+  });
+  return groups;
+}
+
+function strokes(notes, marks) {
+  const list = [], of = [];
+  let dir=-1,pos=0.4;
+  for (const group of chords(notes)) {
+    const i=group[0],a=notes[i][0],mark=marks?.[i]??1;
+    const last=list.at(-1),b=group.reduce((v,j)=>Math.max(v,notes[j][1]),0);
+    if (!mark&&last&&a-last.b<=0.3&&Math.max(last.b,b)-last.a<=6) last.b=Math.max(last.b,b);
+    else {
+      dir=mark===2?1:mark===3?-1:-dir;
+      list.push({a,b,dir,p0:0,p1:0});
+    }
+    group.forEach(()=>of.push(list.length-1));
+  }
+  list.forEach((k, i) => {
+    const prev=list[i-1],rest=prev?k.a-prev.b:9;
+    k.b=Math.min(k.b,list[i+1]?.a??k.b);
+    // Full velocity for v2.
+    let length=clamp(0.1+0.486*(k.b-k.a),0.1,0.96);
+    if (rest>0.35||prev?.dir===k.dir) pos=-0.46*k.dir;
+    const room=0.5-k.dir*pos;
+    if (room<length&&rest>0.12) pos=k.dir*(0.5-length);
+    else if (room<length) length=Math.max(0.05,room);
+    k.p0=pos;
+    pos=k.p1=pos+k.dir*length;
+  });
+  return {list,of};
+}
+function bowAt(list, t) {
+  let a=0,b=list.length;
+  while (a<b) {
+    const m=(a+b)>>1;
+    if (list[m].a<=t) a=m+1;
+    else b=m;
+  }
+  const k=list[a-1],n=list[a];
+  if (!k) return n?.p0??0;
+  if (t<k.b||!n) return mix(k.p0,k.p1,clamp((t-k.a)/Math.max(0.03,k.b-k.a),0,1));
+  const q=clamp((t-k.b)/Math.max(0.02,n.a-k.b),0,1);
+  return mix(k.p1,n.p0,q*q*(3-2*q));
+}
+
+function fingering(notes, open, bow = strokes(notes).of) {
+  const groups=chords(notes);
+  const pitch=(i)=>notes[i][2];
+  const top=groups.map(g=>g.reduce((a,b)=>pitch(b)>pitch(a)?b:a));
+  const back=[];
+  let cost=[0,0,0,0];
+  groups.forEach((g,i)=>{
+    const [t,e,n]=notes[top[i]], prev=pitch(top[i-1]??top[i]);
+    const jump=i&&bow[top[i]]===bow[groups[i-1][0]]?0.7:0.16;
+    back[i]=[];
+    cost=open.map((base,s)=>{
+      const p=n-base;
+      const c=p<0||p>(s===3?34:22)||s<g.length-1?1e6:
+        0.06*Math.max(0,p-5)+0.22*Math.max(0,p-9)+(p===0&&e-t>0.3?0.5:0);
+      if (!i) return c;
+      const paths=open.map((base,r)=>{
+        const q = prev-base;
+        return cost[r]+Math.abs(r-s)*jump+(p&&q?0.05*Math.max(0,Math.abs(p-q)-4):0);
+      });
+      const best=Math.min(...paths);
+      back[i][s]=paths.indexOf(best);
+      return c+best;
+    });
+  });
+  const places=[];
+  let s=cost.indexOf(Math.min(...cost));
+  for (let i=groups.length-1;i>=0;i--) {
+    let q=s;
+    groups[i].sort((a,b)=>pitch(b)-pitch(a)).forEach((n,k)=>{
+      while (q>0&&(pitch(n)<open[q]||(k&&q===s))) q--;
+      const st=k?q:s, p=Math.max(0,pitch(n)-open[st]);
+      places[n]={st,p,fx:1-Math.pow(2,-p/12)};
+      if (k) q=Math.max(0,q-1);
+    });
+    s=back[i][s];
+  }
+  return places;
+}
+
+const soloPlans = new WeakMap();
+
+function soloPlan(data, kind) {
+  const {notes,marks}=data,{list,of}=strokes(notes,marks);
+  const places=fingering(notes,OPEN[kind],of);
+  const N=notes.map(([t,e,n],k)=>({t,e,n,k,...places[k],bow:list[of[k]]}));
+  return {N,list,starts:N.map(n=>n.t),mx:N.reduce((m,n)=>Math.max(m,n.e-n.t),0)};
+}
+
+function stageContext(canvas) {
+  const w=canvas.clientWidth,h=canvas.clientHeight,g=canvas.getContext('2d');
+  if (!g||!w||!h) return;
+  const dpr=Math.min(2,window.devicePixelRatio||1);
+  canvas.width=Math.round(w*dpr);
+  canvas.height=Math.round(h*dpr);
+  g.setTransform(dpr,0,0,dpr,0,0);
+  return [g,w,h];
+}
+
+function drawSolo(canvas, data, t, eink, still) {
+  const frame=stageContext(canvas);
+  if (!frame||!data.solo) return;
+  const [g,W,H]=frame,kind=data.solo.replace('solo_','');
+  let plan=soloPlans.get(data);
+  if (!plan) soloPlans.set(data,plan=soloPlan(data,kind));
+  const fs=clamp((W-24)/33,11,15),B={x:6,y:4.8,w:W-12,h:H-8.8},nx=W/4;
+  const {N,list,starts,mx}=plan;
+  const tall=B.h>B.w*0.8, A=tall?B.w/2:B.h*0.46, Lu=tall?B.h:Math.min(B.w*0.94,A*5.4), ux=B.x+Math.max(fs*1.9,(B.w-Lu*1.04)/2+(tall?0:12)), M=(u,v) => tall?[B.x+B.w/2+v*A,B.y+B.h*u]:[ux+Lu*u,B.y+B.h/2-v*A], BR=0.8, BOW=0.665, k0=B.w<600||B.h<230?1:1.45;
+  const ink=(tone)=>eink?'#000':tone;
+  const stroke = (tone, w, a) => {
+    g.strokeStyle=ink(tone); g.lineWidth=w; g.globalAlpha=a; g.stroke();
+  };
+  const phase=still?0:t;
+  const line=(pts)=>{
+    g.beginPath();
+    pts.forEach(([u,v,a,b,c,d],i)=>{
+      if (!i) g.moveTo(...M(u,v));
+      else if (a===undefined) g.lineTo(...M(u,v));
+      else g.bezierCurveTo(...M(u,v),...M(a,b),...M(c,d));
+    });
+  };
+  const side=(z)=>[[0.2,0.25*z],[0.2,0.5*z,0.22,0.94*z,0.37,0.95*z],[0.47,0.95*z,0.53,0.9*z,0.575,0.8*z],[0.6,0.72*z,0.6,0.63*z,0.685,0.62*z],[0.77,0.63*z,0.78,0.74*z,0.8,0.84*z],[0.86,0.96*z,0.95,1.04*z,1.08,1.06*z]], NW=tall?1:1.4, SV=(s,u)=>mix([-0.2,-0.067,0.067,0.2][s]*NW,[-0.34,-0.113,0.113,0.34][s],clamp(u/BR,0,1.2));
+  const act=[];
+  let cur=null,sum=0;
+  for (let i=firstFrom(starts,t-mx-1.2);i<N.length&&N[i].t<=t;i++) {
+    const n=N[i], rel=t-n.e, a=rel>0?Math.exp(-rel*3.6):0.78+0.22*Math.exp((n.t-t)*3);
+    if (a>0.02) act[n.st]={n,a};
+    cur=n; sum=Math.max(sum,a);
+  }
+  if (!eink) {
+    g.globalCompositeOperation='lighter';
+    const [x,y]=M(0.6,0);
+    glow(g,'#d08f52',x,y,tall?B.w*0.95:Lu*0.62,B.h*(tall?0.6:0.85),0.17+0.24*sum);
+    g.globalCompositeOperation='source-over';
+  }
+  g.lineCap=g.lineJoin='round';
+  for (const z of [-1,1]) {
+    line(side(z)); stroke('#c98f58',1.5*k0,0.42+0.3*sum);
+    if (!eink) stroke('#c98f58',6*k0,0.13);
+    // F-holes
+    line([[0.675,0.46*z],[0.655,0.5*z,0.665,0.55*z,0.69,0.53*z],[0.74,0.49*z,0.77,0.6*z,0.835,0.55*z],[0.865,0.52*z,0.875,0.58*z,0.855,0.62*z]]); stroke('#e0ab74',2.2*k0,0.6+0.3*sum);
+  }
+  const edge=0.41*Math.sqrt(NW);
+  line([[0,-0.27*NW],[0.555,-edge],[0.572,0],[0.555,edge],[0,0.27*NW]]); g.closePath();
+  g.globalAlpha=0.9; g.fillStyle=eink?'#fff':'#0b0a0d'; g.fill(); stroke('#a98359',k0,0.36);
+  line([[BR,-0.47],[BR-0.018,-0.3,BR-0.018,0.3,BR,0.47]]); stroke('#e7c08c',3*k0,0.75);
+  line([[0.93,-0.24],[0.93,0.24],[1.08,0.16],[1.08,-0.16],[0.93,-0.24]]); stroke('#e7c08c',1.2*k0,0.4);
+  const tint=['#d59a6a','#dcae84','#e2c7a6','#f0e4d2'];
+  for (let s=0;s<4;s++) {
+    const v=act[s], th=[2.6,2.1,1.6,1.2][s]*k0;
+    const rest=(a,b)=>{ line([[a,SV(s,a)],[b,SV(s,b)]]); g.stroke(); };
+    g.strokeStyle=ink(tint[s]); g.lineWidth=th; g.globalAlpha=v?0.8:0.55;
+    if (!v) { rest(0,0.93); continue; }
+    const u0=v.n.p?v.n.fx*BR:0; rest(0,u0); rest(BR,0.93);
+    const amp=(0.018+0.052*v.a)*[1.15,1,0.88,0.76][s]*Math.sqrt(1-v.n.fx*0.55);
+    const wave=(c,lw,al)=>{ g.globalAlpha=al; g.lineWidth=lw; g.beginPath(); for (let j=0;j<=26;j++) { const q=j/26, u=mix(u0,BR,q), [x,y]=M(u,SV(s,u)+c*Math.sin(q*Math.PI)*(1+0.2*Math.sin(q*Math.PI*3+phase*9))); if (j) g.lineTo(x,y); else g.moveTo(x,y); } g.stroke(); };
+    if (!eink) {
+      g.globalCompositeOperation='lighter';
+      for (let j=0;j<7;j++) wave(amp*Math.cos(j*Math.PI/6),th*0.5,0.16+0.2*v.a);
+    } g.strokeStyle=ink('#fff3dd'); wave(amp*Math.cos(phase*(34+s*8)),th*0.75,0.4+0.5*v.a);
+    const [fx,fy]=M(Math.max(0.012,u0),SV(s,u0)), r=20.4*k0*(1+v.a);
+    if (!eink) glow(g,'#ffd9a0',fx,fy,r,r,0.9*v.a);
+    g.globalAlpha=Math.min(1,v.a*1.6); g.fillStyle=ink('#fff6e6'); g.beginPath(); g.arc(fx,fy,3.6*k0,0,Math.PI*2); g.fill(); g.globalCompositeOperation='source-over'; }
+  if (cur) { const n=cur, idle=clamp(1-(t-n.bow.b-0.5)/0.8,0.25,1), sv=SV(n.st,BOW), tilt=[-1,-0.35,0.35,1][n.st]*0.15*A/Lu, reach=tall?1.25:0.86, sh=-bowAt(list,t)*(tall?1.2:0.44), mid=sv*(tall?1:0.5)+sh, a=M(BOW+tilt,mid-reach), b=M(BOW-tilt,mid+reach);
+    g.beginPath(); g.moveTo(...a); g.lineTo(...b); stroke('#f3e6cd',1.6*k0,0.9*idle);
+    g.beginPath(); g.moveTo(...a); g.quadraticCurveTo(...M(BOW-0.13*A/Lu,sv+sh),...b);
+    stroke('#b9793f',2.6*k0,0.75*idle);
+    if (!eink) {
+      g.globalCompositeOperation='lighter';
+      const [hx,hy]=M(BOW,sv), v=act[n.st]?.a??0;
+      glow(g,'#ffe2b4',hx,hy,30*k0,30*k0,0.75*v);
+      if (!still) for (let j=0;j<9;j++) { const q=frac(t*0.8+j/9), r1=frac(j*0.618+n.k*0.37), r2=frac(j*0.387+n.k*0.71), r=(1.6+1.8*r1)*k0;
+        glow(g,'#fff0d6',hx+(r1-0.5)*70*k0*q,hy+(r2-0.35)*60*k0*q,r,r,v*0.95*(1-q));
+      }
+    }
+  }
+  if (!eink) g.globalCompositeOperation='lighter';
+  for (let i=firstFrom(starts,t-0.7),e=firstFrom(starts,t);i<e;i++) {
+    const {t:start,st,fx}=N[i], u=fx*BR, [x,y]=M(Math.max(0.012,u),SV(st,u)), y0=-4;
+    g.beginPath(); g.moveTo(nx,y0); g.quadraticCurveTo(nx+(x-nx)*0.12,mix(y0,y,0.6),x,y);
+    stroke('#ffdca8',1.3,0.75*Math.pow(1-(t-start)/0.7,1.7));
+  }
+  g.globalCompositeOperation='source-over'; g.textBaseline='middle'; g.textAlign='center';
+  g.globalAlpha=0.85; g.fillStyle=ink('#b9a78f'); g.font='500 '+fs*0.95+'px '+FONT;
+  if (tall||Math.abs(SV(1,0)-SV(0,0))*A>fs*0.95) for (let s=0;s<4;s++) { const [x,y]=M(0,SV(s,0)); g.fillText(SNAME[kind][s],tall?x:x-fs*1.1,tall?y-fs*0.95:y); }
+  const v=cur&&act[cur.st];
+  if (v&&v.a>=0.22&&v.n===cur) {
+    const [x,y]=M(Math.max(0.03,v.n.fx*BR),SV(v.n.st,0.1)); g.globalAlpha=Math.min(1,v.a*1.7); g.fillStyle=ink('#fff7e8'); g.font='600 '+fs*1.4+'px '+FONT; g.textAlign=tall?'left':'center';
+    g.fillText(SOL[v.n.n%12],tall?M(0,0.46)[0]:x,tall?y:M(0,0.56)[1]); }
+  if (!eink) {
+    g.globalAlpha=1;
+    const x=W-26,fade=g.createLinearGradient(x,0,W,0);
+    fade.addColorStop(0,'transparent'); fade.addColorStop(1,'#000');
+    g.globalCompositeOperation='destination-out';
+    g.fillStyle=fade; g.fillRect(x,0,W-x,H);
+    g.globalCompositeOperation='source-over';
+  }
+}
+// solo:end
+
+function drawStage(canvas, data, time) {
+  const frame=stageContext(canvas);
+  if (!frame) return;
+  const [ctx,width,height]=frame;
+  const eink = data.solo && document.documentElement.dataset.eink;
+  const shade = data.solo ? 0 : 1;
+  const style = getComputedStyle(canvas);
+  const past = 1.6;
+  const span = 6.4;
+  const head = past / span * width;
+  const [lo, hi] = data.range ?? [28, 100];
+  const k = clamp(height / 100, 0.72, 1.35), pad = data.solo ? 8 * k : 6;
+  ctx.fillStyle = data.solo ? (eink === '1' ? '#000' : '#252934') : style.getPropertyValue('--border');
+  for (let line = 0; line < 5; line++) ctx.fillRect(0, data.solo ? Math.round(height * (0.2 + line * 0.15)) : 13 + line * 11, width, 1);
+  for (let i = firstFrom(data.ends, time - past); i < data.notes.length && data.notes[i][0] < time + span - past; i++) {
+    const [start, end, pitch, instrument] = data.notes[i];
+    if (end < time - past) continue;
+    const x = head + (start - time) / span * width;
+    const x2 = head + (end - time) / span * width;
+    const y = height - pad - (clamp(pitch, lo, hi) - lo) / (hi - lo) * (height - 2 * pad);
+    const sounding = start <= time && end >= time;
+    const opacity = sounding ? 1 : start < time ? 0.3 : 0.75;
+    const tone = TONES[data.instruments[instrument].tone];
+    const lit = data.solo && sounding && eink !== '1';
+    if (lit) {
+      ctx.globalCompositeOperation = 'lighter';
+      glow(ctx, tone[0], x, y, 16 * k, 16 * k, 0.35);
+      ctx.globalCompositeOperation = 'source-over';
+    }
+    ctx.fillStyle = eink === '1' ? '#000' : lit ? '#ffe3b3' : tone[shade];
+    ctx.globalAlpha = opacity * 0.3;
+    if (x2 - x > (data.solo ? 11 : 10)) ctx.fillRect(x, y - 1.2, x2 - x, 2.5);
+    ctx.globalAlpha = opacity;
+    ctx.beginPath();
+    if (data.solo) {
+      ctx.ellipse(x, y, (sounding ? 5.4 : 4.3) * k, (sounding ? 4 : 3.1) * k, -0.35, 0, Math.PI * 2);
+      if (y < height * 0.45) ctx.fillRect(x - 4.4 * k, y, 1.2, 15 * k);
+      else ctx.fillRect(x + 3.3 * k, y - 15 * k, 1.2, 15 * k);
+    } else ctx.ellipse(x, y, sounding ? 4.5 : 3.5, sounding ? 3.3 : 2.5, -0.35, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+  ctx.fillStyle = data.solo ? (eink === '1' ? '#000' : '#ffcf5c') : style.getPropertyValue('--green');
+  ctx.fillRect(head - 1, 0, 2, height);
+}
+
+function mount(card) {
+  const audio = card.querySelector('audio');
+  const box = card.querySelector('.nt-stage-box');
+  const title = card.dataset.ntTitle;
+  const markers = JSON.parse(card.dataset.ntMarkers).sort((a, b) => a.timeSec - b.timeSec);
+  const hasText = markers.some(marker => marker.text);
+  const lead = card.hasAttribute('data-nt-lead');
+  const timed = lead ? [...document.querySelectorAll('[data-nt-at]')] : [];
+  const times = timed.map(button => Number(button.dataset.ntAt)).sort((a, b) => a - b);
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let data = null, view = null, strip = null;
+  let started = false, outside = false, frame = 0, drawn = 0, key = null, passage = -1;
+
+  const active = () => markers.reduce((found, marker, index) => marker.timeSec <= audio.currentTime + 0.05 ? index : found, 0);
+  const playing = () => !audio.paused && !audio.ended;
+  const toggle = () => { if (audio.paused) audio.play().catch(() => {}); else audio.pause(); };
+  const describe = () => {
+    if (view && view.stage) view.stage.setAttribute('aria-label', `지금 연주 중: ${soundingText(data, litAt(data, audio.currentTime))}`);
+  };
+
+  function buildStrip() {
+    const root = el('div', 'nt-strip', document.body);
+    root.setAttribute('role', 'region');
+    root.setAttribute('aria-label', '듣는 중인 음악');
+    root.hidden = true;
+    const button = toggleButton(root);
+    button.addEventListener('click', toggle);
+    const text = el('button', 'nt-strip-text', root);
+    text.type = 'button';
+    text.addEventListener('click', () => card.scrollIntoView({ block: 'center' }));
+    return { root, button, strong: el('strong', '', text), span: el('span', '', text), dots: new Map() };
+  }
+
+  function buildDots() {
+    if (data.instruments.length < 2) return;
+    const dots = svg('svg', { class: 'nt-dots', viewBox: '0 0 92 58', 'aria-hidden': 'true' }, strip.root);
+    stageRows(data).forEach((row, r) => row.forEach((item, c) => {
+      const d = c - (row.length - 1) / 2;
+      strip.dots.set(item.index, svg('circle', {
+        cx: 46 + d * Math.min(18, 82 / Math.max(1, row.length - 1)), cy: 12 + r * 13 - Math.min(6, d * d * 1.2),
+        r: 3, fill: '#4d6459' }, dots));
+    }));
+  }
+
+  function lights() {
+    const lit = litAt(data, audio.currentTime);
+    if (lit.join() === key) return;
+    key = lit.join();
+    view.seats.forEach((seat, index) => seat.classList.toggle('is-on', lit.includes(index)));
+    strip.strong.textContent = soundingText(data, lit);
+    strip.dots.forEach((dot, index) => {
+      const on = lit.includes(index);
+      dot.setAttribute('r', on ? 4.6 : 3);
+      dot.setAttribute('fill', on ? TONES[data.instruments[index].tone][0] : '#4d6459');
+    });
+  }
+
+  // audio.currentTime is the only clock for everything drawn here.
+  function paint(force, stamp) {
+    if (!data) return;
+    lights();
+    if (force || !reduced.matches || stamp - drawn >= 500) {
+      drawn = stamp;
+      drawStage(view.canvas, data, audio.currentTime);
+      if (view.solo) drawSolo(view.solo, data, audio.currentTime, document.documentElement.dataset.eink === '1', reduced.matches);
+    }
+  }
+
+  function sync() {
+    const time = audio.currentTime;
+    const duration = Number.isFinite(audio.duration) ? audio.duration : 0;
+    const now = active();
+    const total = `${clock(time)} / ${clock(duration)}`;
+    if (hasText && now !== passage) {
+      passage = now;
+      card.querySelector('.nt-passage strong').textContent = markers[now].label;
+      card.querySelector('.nt-passage p').textContent = markers[now].text || '';
+      describe();
+    }
+    if (view?.solo && !hasText && now !== passage) {
+      passage = now;
+      card.querySelectorAll('.nt-audio-markers .btn').forEach(button => {
+        if (Number(button.dataset.ntAudioSeek) === markers[now]?.timeSec) button.setAttribute('aria-current', 'true');
+        else button.removeAttribute('aria-current');
+      });
+    }
+    timed.forEach(button => {
+      const at = Number(button.dataset.ntAt);
+      const next = times.find(value => value > at);
+      const heard = !audio.ended && (!audio.paused || audio.played.length > 0);
+      button.parentElement.classList.toggle('is-now', heard && time + 0.05 >= at && (next === undefined || time + 0.05 < next));
+    });
+    if (view) {
+      showPlaying(view.button, playing());
+      view.range.max = duration || 1;
+      view.range.value = duration ? Math.min(time, duration) : 0;
+      view.range.disabled = !duration;
+      view.range.setAttribute('aria-valuetext', total);
+      view.now.textContent = clock(time);
+      view.total.textContent = clock(duration);
+      if (view.ticks !== duration) {
+        view.ticks = duration;
+        view.track.querySelectorAll('b').forEach(tick => tick.remove());
+        markers.slice(1).filter(marker => marker.timeSec < duration).forEach(marker => {
+          const tick = el('b', '', view.track);
+          tick.style.left = `${marker.timeSec / duration * 100}%`;
+          tick.setAttribute('aria-hidden', 'true');
+        });
+      }
+    }
+    showPlaying(strip.button, playing());
+    if (!data) strip.strong.textContent = title;
+    strip.span.textContent = data ? `${total} · ${title}` : total;
+    strip.root.hidden = !(started && outside);
+  }
+
+  function loop(stamp) {
+    paint(false, stamp);
+    if (playing()) frame = requestAnimationFrame(loop);
+  }
+  function refresh() {
+    cancelAnimationFrame(frame);
+    sync();
+    paint(true, performance.now());
+    if (data && playing()) frame = requestAnimationFrame(loop);
+  }
+
+  function buildStage() {
+    const rows = stageRows(data);
+    const seats = new Map();
+    let stage = null;
+    if (data.instruments.length > 1) {
+      stage = el('div', 'nt-stage', box);
+      stage.setAttribute('role', 'img');
+      rows.forEach(row => {
+        const line = el('div', 'nt-stage-row', stage);
+        row.forEach((item, c) => {
+          const seat = el('span', 'nt-seat', line);
+          seat.textContent = item.name;
+          seat.style.setProperty('--tone', TONES[item.tone][0]);
+          seat.style.setProperty('--arc', `${-Math.round((c - (row.length - 1) / 2) ** 2 * 1.5)}px`);
+          seats.set(item.index, seat);
+        });
+      });
+    }
+    const surface = data.solo ? el('div', 'nt-solo-stage', box) : box;
+    const canvas = el('canvas', 'nt-stage-notes', surface);
+    canvas.setAttribute('aria-label', '다가오는 음표. 눌러서 재생 위치 이동');
+    let solo = null;
+    if (data.solo) {
+      card.classList.add('is-solo');
+      solo = el('canvas', 'nt-solo', surface);
+      solo.setAttribute('aria-label', '독주 현악 무대');
+      solo.addEventListener('click', toggle);
+    }
+    canvas.addEventListener('click', event => {
+      const rect = canvas.getBoundingClientRect();
+      if (!rect.width || !Number.isFinite(audio.duration)) return;
+      const time = audio.currentTime + (event.clientX - rect.left) / rect.width * 6.4 - 1.6;
+      seekAudioSafe(audio, Math.max(0, Math.min(audio.duration, time)), false);
+    });
+    const row = el('div', 'nt-play-row', box);
+    const button = toggleButton(row);
+    button.addEventListener('click', toggle);
+    const bar = el('div', 'nt-bar', row);
+    const track = el('div', 'nt-track', bar);
+    const range = el('input', 'nt-audio-scrubber', track);
+    range.type = 'range';
+    range.min = 0;
+    range.step = 'any';
+    range.setAttribute('aria-label', '재생 위치');
+    range.addEventListener('input', () => { seekAudioSafe(audio, range.valueAsNumber, false); });
+    const foot = el('div', 'nt-times', bar);
+    view = { stage, seats, solo, canvas, button, track, range, now: el('span', '', foot), total: el('span', '', foot), ticks: null };
+    buildDots();
+    box.hidden = false;
+    audio.removeAttribute('controls');
+    const resize = new ResizeObserver(refresh);
+    resize.observe(canvas);
+    if (solo) resize.observe(solo);
+    describe();
+  }
+
+  strip = buildStrip();
+  ['play', 'pause', 'ended', 'seeking', 'seeked', 'timeupdate', 'loadedmetadata', 'durationchange'].forEach(name => {
+    audio.addEventListener(name, name === 'timeupdate' ? sync : refresh);
+  });
+  audio.addEventListener('pause', describe);
+  audio.addEventListener('seeked', describe);
+  audio.addEventListener('ended', () => { started = false; sync(); });
+  // The most recently started card owns the strip.
+  window.addEventListener('nt-audio-play', event => { started = event.detail === audio; sync(); });
+  new IntersectionObserver(entries => { outside = !entries[entries.length - 1].isIntersecting; sync(); }).observe(card);
+  timed.forEach(button => {
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      const at = Number(button.dataset.ntAt);
+      seekAudioSafe(audio, at, true).catch(() => {});
+    });
+  });
+  refresh();
+
+  if (!card.dataset.ntStage) return;
+  fetch(card.dataset.ntStage)
+    .then(response => response.ok ? response.json() : null)
+    .then(raw => {
+      data = prepareStageNotes(raw);
+      if (!data) return;
+      buildStage();
+      refresh();
+    })
+    .catch(() => {});
+}
+
+document.querySelectorAll('.nt-audio[data-nt-rich]').forEach(mount);
+// Plain cards report too, so the strip never stays on an earlier recording.
+document.querySelectorAll('.nt-audio audio').forEach(audio => audio.addEventListener('play', () => {
+  window.dispatchEvent(new CustomEvent('nt-audio-play', { detail: audio }));
+}));
+})();
+</script>
+</body>
+</html>
