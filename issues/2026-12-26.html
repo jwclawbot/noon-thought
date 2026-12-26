@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2f6f58">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="robots" content="noindex, nofollow">
+<title>기억을 통째로 옮겨도 나는 나일까 · 정오의 사유 제8호</title>
+<style>
+:root{--bg:#f7f4ee;--surface:#ffffff;--border:#e6dfd8;--tile:#f3efe6;--ink:#141413;--text:#3d3d3a;--muted:#77746c;--accent:#9a4a30;--accent-soft:#f6e7e0;--green:#205c45;--green-soft:#e4efea;--gold-soft:#f7f0df;--gold-ink:#6b4e12;--radius:12px;--serif:'AppleMyungjo','NanumMyeongjo','Noto Serif KR',Georgia,serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;line-height:1.7;word-break:keep-all}
+a{color:var(--green)}a:hover{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:16px 16px 56px;display:flex;flex-direction:column;gap:16px}
+.wrap.reader{max-width:720px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 22px;margin:0}
+.meta{font-size:12.5px;color:var(--muted);font-weight:500}
+.foot{padding-top:14px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border:1px solid var(--border);border-radius:9999px;background:var(--surface);color:var(--ink);font:inherit;font-size:13px;font-weight:600;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--tile);color:var(--ink)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}.btn.dark:hover{background:#000;color:#fff}
+.btn.off{color:#b3aea3;background:var(--tile);cursor:default;pointer-events:none}
+
+.topnav{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:6px 0 10px;border-bottom:1px solid var(--border)}
+@media (min-width:640px){.topnav{flex-direction:row;align-items:center;justify-content:space-between}}
+.brand-icon,.banner-icon,.badge-icon{vertical-align:middle;border-radius:5px;flex:none}
+.topnav .brand{display:inline-flex;align-items:center;gap:8px;font-family:var(--serif);font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.topnav .links{display:flex;gap:8px;flex-wrap:nowrap}
+.topnav .links a{text-decoration:none;font-size:13.5px;font-weight:600;padding:6px 14px;border:1px solid var(--border);border-radius:9999px;background:var(--surface);color:var(--ink)}
+.topnav .links a[aria-current=page]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.team-foot{padding-top:14px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+.mini-team{display:flex;flex-wrap:wrap;gap:10px 18px;list-style:none;margin:0 0 12px;padding:0}
+.mini-team li{display:flex;align-items:center;gap:8px}
+.av{width:36px;height:36px;border-radius:50%;object-fit:cover;background:var(--tile);border:2px solid var(--surface);box-shadow:0 0 0 1px var(--border);display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);flex:none}
+.av.lg{width:84px;height:84px;font-size:30px}
+.team-foot p{margin:4px 0}
+
+.reader-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.reader-nav .pair{display:flex;gap:8px;flex-wrap:wrap}
+.header-card{display:flex;flex-direction:column;gap:12px}
+.header-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.meta-line{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:12.5px;color:var(--muted);font-weight:500}
+.source-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:9999px;background:var(--green-soft);color:var(--green);font-size:12px;font-weight:700}
+.issue-no{padding:2px 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:700}
+.title{margin:0;font-family:var(--serif);font-size:26px;line-height:1.32;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.subtitle{font-size:15.5px;line-height:1.6;color:var(--text)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{padding:2px 9px;border-radius:9999px;background:var(--tile);color:var(--text);font-size:12px;font-weight:700}
+.credits{padding-top:10px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+.credit-fallback{display:inline-flex;padding:2px 9px;border-radius:9999px;background:var(--gold-soft);color:var(--gold-ink);font-weight:700}
+.hero-card,.image-card{margin:0;padding:0;overflow:hidden;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)}
+.hero-media,.image-card-media{display:flex;justify-content:center;align-items:center;background:var(--tile);overflow:hidden}
+.hero-media img,.image-card-media img{display:block;width:auto;max-width:100%;height:auto;max-height:520px;object-fit:contain;margin:0 auto}
+.hero-caption{display:flex;flex-direction:column;gap:4px;padding:13px 16px;font-size:13px;line-height:1.55;color:var(--text)}
+.hero-caption strong{font-family:var(--serif);font-size:15px;color:var(--ink)}
+.credit-link{align-self:flex-start;color:var(--green);font-size:12px;font-weight:600;text-decoration:none}.credit-link:hover{text-decoration:underline}
+.article{display:flex;flex-direction:column;gap:16px}
+.paragraph-card{display:flex;flex-direction:column;gap:12px}
+.sec-heading{font-family:var(--serif);margin:0;font-size:18px;line-height:1.4;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.prose{margin:0;font-size:15.5px;line-height:1.85;color:var(--text);overflow-wrap:anywhere;white-space:pre-line}
+.quote{margin:2px 0 0;border-left:3px solid var(--accent);background:var(--tile);border-radius:0 8px 8px 0;padding:10px 14px;font-size:14px;line-height:1.7;color:var(--ink)}
+.image-card-media{padding:12px}.image-card-media img{max-height:360px;border-radius:8px}
+.image-card-media a{display:block;max-width:100%;min-width:0;cursor:zoom-in}
+.image-card.is-wide{display:flex;flex-direction:column}
+.image-card.is-wide .image-card-media a,.image-card.is-wide .image-card-media img{width:100%}
+.image-card.is-wide .image-card-media img{max-height:none}
+.image-card-body{display:flex;flex-direction:column;gap:6px;padding:14px 16px}
+.image-label{align-self:flex-start;padding:2px 8px;border-radius:6px;background:var(--tile);color:var(--muted);font-size:11.5px;font-weight:700}
+.image-card-title{font-family:var(--serif);margin:0;font-size:16px;line-height:1.4;color:var(--ink)}
+.image-card-caption{margin:0;font-size:13.5px;line-height:1.6}
+.image-card-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px;font-size:13px;font-weight:600}
+@media (min-width:640px){.image-card.has-media:not(.is-wide){display:grid;grid-template-columns:minmax(180px,240px) 1fr;align-items:stretch}.image-card.has-media:not(.is-wide) .image-card-media img{max-height:280px}}
+.table-card{display:flex;flex-direction:column;gap:10px;padding:16px 18px}
+.table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.table-card table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.5}
+.table-card th,.table-card td{padding:9px 10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+.table-card thead th{background:var(--tile);color:var(--ink);font-weight:700;font-size:12.5px}
+.table-card tbody tr:last-child td{border-bottom:0}
+.diagram{display:flex;flex-direction:column;gap:12px;padding:18px 20px}
+.diagram-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.diagram-item{position:relative;min-width:0}
+.diagram-card{display:flex;flex-direction:column;align-items:flex-start;gap:4px;height:100%;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:var(--tile);overflow-wrap:anywhere}
+.diagram-fig{align-self:center;width:104px;height:104px;object-fit:contain;border:1px solid var(--border);border-radius:10px;background:#fff}
+.diagram-badge{padding:1px 8px;border-radius:9999px;background:var(--green-soft);color:var(--green);font-size:11.5px;font-weight:700}
+.diagram-label{font-size:14.5px;line-height:1.4;color:var(--ink)}
+.diagram-value{font-size:13px;line-height:1.6}
+.diagram-marker{display:none}
+.diagram-caption{margin:0}
+.dg-steps .diagram-list{grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px}
+.dg-steps .diagram-marker{position:absolute;top:-9px;left:12px;z-index:1;display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:800}
+.dg-steps .diagram-item:not(:last-child)::after{content:'→';position:absolute;top:50%;right:-16px;width:14px;color:var(--accent);font-size:15px;font-weight:800;text-align:center;transform:translateY(-50%)}
+.dg-compare .diagram-list{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.dg-compare .diagram-card{background:var(--surface);border-top:3px solid var(--accent)}
+.dg-compare .diagram-item:nth-child(even) .diagram-card{border-top-color:var(--green)}
+.dg-timeline .diagram-list{gap:0}
+.dg-timeline .diagram-item{padding:0 0 14px 28px}
+.dg-timeline .diagram-item::before{content:'';position:absolute;top:6px;bottom:-6px;left:6px;width:2px;background:var(--border)}
+.dg-timeline .diagram-item:last-child::before{display:none}
+.dg-timeline .diagram-marker{position:absolute;top:4px;left:0;z-index:1;display:block;width:14px;height:14px;border:3px solid var(--surface);border-radius:50%;background:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.dg-timeline .diagram-card{background:transparent;border:0;padding:0}
+.dg-timeline .diagram-badge{order:-1}
+.refs{padding:0}
+.refs>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;padding:14px 16px;font-size:14px;font-weight:700;color:var(--ink);min-height:44px}
+.refs>summary::-webkit-details-marker{display:none}
+.refs-chevron{color:var(--muted);font-size:12px;font-weight:600}.refs[open] .refs-chevron{transform:rotate(90deg)}
+.refs-body{display:flex;flex-direction:column;padding:0 16px 14px;border-top:1px solid var(--border);gap:12px}
+.ref-list{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.ref-item{display:flex;flex-direction:column;gap:6px;padding-bottom:12px;border-bottom:1px solid var(--border)}.ref-item:last-child{padding-bottom:0;border-bottom:0}
+.ref-title{font-size:13.5px;font-weight:700;color:var(--ink);text-decoration:none}a.ref-title:hover{color:var(--green);text-decoration:underline}
+.ref-ko{margin:0;padding:9px 12px;border-left:3px solid var(--green);background:var(--tile);border-radius:0 8px 8px 0;font-size:13.5px;line-height:1.65;color:var(--ink);font-weight:500}
+.ref-lang-tag{display:inline-block;margin-right:6px;font-size:11px;font-weight:700;color:var(--green)}
+.ref-orig{margin:0;padding:7px 11px;background:var(--surface);border:1px dashed var(--border);border-radius:8px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.ref-excerpt{margin:0;font-size:13px;line-height:1.6}
+.cc-note{margin:0;padding-top:8px;border-top:1px dashed var(--border);font-size:11.5px;line-height:1.5;color:var(--muted)}
+.questions-card{display:flex;flex-direction:column;gap:14px}
+.questions-card h2{font-family:var(--serif);margin:0;font-size:17px;color:var(--ink)}
+.nt-comments{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.nt-comments h2{font-family:var(--serif);margin:0;font-size:17px;color:var(--ink)}
+.nt-comments .nt-guide{margin:0;font-size:13px;color:var(--muted,#6b7280)}
+.questions{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.question-item{display:flex;align-items:flex-start;gap:8px;padding:10px 12px;border-radius:10px;background:var(--tile);font-size:14px;line-height:1.6;color:var(--ink)}
+.question-num{flex:none;font-weight:700;color:var(--green)}
+@media (max-width:720px){.title{font-size:22px}.header-card,.paragraph-card{padding:16px 16px}.diagram-fig{width:84px;height:84px}.dg-steps .diagram-item:not(:last-child)::after{content:'↓';top:auto;bottom:-16px;right:auto;left:calc(50% - 7px);transform:none}}
+
+.nt-share,.nt-subscribe{cursor:pointer;font:inherit}
+.nt-green{background:#2f6b3f;color:#fff;border-radius:999px;padding:8px 16px;text-decoration:none;display:inline-block}
+.nt-invite{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+.nt-invite .nt-guide{margin:0;flex:1 1 100%}
+.nt-toast{font-size:13px;color:#2f6b3f}
+.nt-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0}
+
+.fn-link{display:inline-block;vertical-align:.25em;margin:0 .15em;padding:0 .38em;min-width:1.6em;text-align:center;border:1px solid var(--border);border-radius:6px;background:var(--tile);font-size:.72em;font-weight:700;line-height:1.65;text-decoration:none}
+.fn-link:hover,.fn-link[aria-expanded=true]{background:var(--green-soft);color:var(--green);border-color:var(--green)}
+.fn-popover{position:fixed;inset:auto;z-index:10;display:grid;gap:6px;width:min(320px,calc(100vw - 24px));max-height:calc(100vh - 16px);overflow:auto;overscroll-behavior:contain;margin:0;padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--ink);box-shadow:0 8px 28px rgba(0,0,0,.22);font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+.fn-actions{display:flex;flex-wrap:wrap;gap:8px}
+.fn-actions a,.fn-actions button{padding:3px 0;border:0;background:transparent;color:var(--green);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
+.ref-flash{border-radius:6px;background:var(--green-soft);outline:2px solid var(--green);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="wrap reader"><nav class="topnav" aria-label="사이트"><a class="brand" href="../index.html"><img class="brand-icon" src="../assets/favicon.svg" alt="" width="22" height="22" aria-hidden="true">정오의 사유</a><span class="links"><a href="../index.html">📖 서가</a><a href="../about.html">✨ 소개</a><a class="btn nt-subscribe" href="https://forms.gle/gPoKonKnA33YcTCFA" target="_blank" rel="noopener noreferrer">✉️ 구독 신청</a></span></nav><nav class="reader-nav" aria-label="호 이동"><a class="btn" href="../index.html">← 서가로</a><span class="pair"><a class="btn" href="2026-12-25.html">◀ 이전 호</a><span class="btn off">다음 호 ▶</span></span></nav><article class="article"><header class="card header-card"><div class="header-top"><span class="source-badge"><img class="badge-icon" src="../assets/favicon.svg" alt="" width="16" height="16" aria-hidden="true">정오의 사유</span><div class="meta-line"><span class="issue-no">제8호</span><span>2026-12-26</span><span>약 6분</span><span>기술×인문</span></div></div><h1 class="title">기억을 통째로 옮겨도 나는 나일까</h1><div class="subtitle">《블레이드 러너》의 이식된 기억과 《공각기동대》의 의체, 그리고 2,000년 전 ‘테세우스의 배’가 벌이는 정체성의 두 시선 대결</div><div class="tags"><span class="tag">SF</span><span class="tag">애니메이션</span><span class="tag">테세우스의 배</span><span class="tag">정체성</span></div><div class="credits"><span>📚 자료·원문 검증 🦄 나래 · ✍️ 에세이 집필 🦄 나래</span></div></header><figure class="hero-card"><div class="hero-media"><img src="../assets/2026-12-26/hero_trireme_olympias.jpg" alt="고대 아테네 삼단노선 복원선 ‘올림피아스(Olympias)’" loading="lazy"></div><figcaption class="hero-caption"><strong>고대 아테네 삼단노선 복원선 ‘올림피아스(Olympias)’</strong><span>썩은 나무 판자를 하나씩 새것으로 갈아 끼우면서도 아테네인들은 왜 이 배를 여전히 같은 영웅의 배로 불렀을까. 2,000년 전의 질문이 오늘날 의체와 AI 앞에서 되살아난다.</span><a class="credit-link" href="https://commons.wikimedia.org/wiki/File:%22Olympias%22,_Nachbau_einer_Triere_im_Schiffsmuseum_Trokadero_Marina,_Paleo_Faliro,_Athen.jpg" rel="noopener noreferrer">출처 ↗</a></figcaption></figure><section class="card paragraph-card"><h2 class="sec-heading">1. 백업 파일이 원본을 대신할 수 있을까</h2><p class="prose">몸의 부품을 하나씩 기계로 바꾸거나, 뇌 속 기억을 새 몸으로 통째로 옮겨 심을 수 있다면 그렇게 태어난 존재는 여전히 ‘나’일까. SF 영화와 애니메이션이 오랫동안 붙들어 온 이 질문은 사실 2,000년 전 고대 그리스의 배 한 척에서 시작된 철학의 난제다. ‘나’를 이루는 본질이 기억의 연속성인지, 아니면 몸과 물질의 계보인지를 두고 두 시선이 정면으로 맞선다.</p><blockquote class="quote">10년 전 쓰던 휴대폰의 사진과 연락처를 새 기기로 옮겼을 때, 데이터는 이어졌지만 손에 쥔 물건은 전혀 다른 기기다. 사람에게도 같은 기준이 통할까.</blockquote></section><section class="card paragraph-card"><h2 class="sec-heading">2. 시선 1 — “기억이 이어지면 나다”</h2><p class="prose">첫 번째 시선은 몸이 아니라 의식과 기억의 실타래를 자아의 뼈대로 본다. 17세기 말 철학자 존 로크는 『인간지성론』에서 만약 왕자의 기억과 의식이 통째로 구두장이의 몸으로 옮겨간다면, 겉모습은 구두장이여도 그 사람은 왕자라고 주장했다.<a class="fn-link" href="#ref-1" data-fn="1" title="로크의 심리적 연속성 기준과 복제·분열(fission) 역설, 그리고 동일성 자체보다 심리적·물리적 연결이 생존에서 중요하다는 파핏의 이론을 다룬다.">1</a> 인체의 세포와 살은 평생에 걸쳐 바뀌지만, 어제의 경험과 오늘의 자각을 하나로 묶는 기억의 고리가 살아 있는 한 같은 인격이라는 논리다.<a class="fn-link" href="#ref-1" data-fn="1" title="로크의 심리적 연속성 기준과 복제·분열(fission) 역설, 그리고 동일성 자체보다 심리적·물리적 연결이 생존에서 중요하다는 파핏의 이론을 다룬다.">1</a></p><p class="prose">이 명쾌한 기준에 서늘한 균열을 낸 작품이 리들리 스콧의 SF 영화 《블레이드 러너》(1982, 원작 필립 K. 딕 1968)다.<a class="fn-link" href="#ref-2" data-fn="2" title="필립 K. 딕의 1968년 소설을 원작으로 리들리 스콧이 1982년 연출한 SF 영화. 이식된 가짜 기억을 가진 레플리칸트 레이첼의 정체성 혼란을 담았다.">2</a> 주인공 데커드가 마주한 레이첼은 자신이 인간이라고 굳게 믿는다. 어린 시절 거미가 부화하던 기억도 있고, 낡은 가족사진도 품고 있기 때문이다. 하지만 그 기억들은 제작사 회장이 자기 조카의 유년 시절 기억을 복사해 이식한 데이터에 불과했다.<a class="fn-link" href="#ref-2" data-fn="2" title="필립 K. 딕의 1968년 소설을 원작으로 리들리 스콧이 1982년 연출한 SF 영화. 이식된 가짜 기억을 가진 레플리칸트 레이첼의 정체성 혼란을 담았다.">2</a> 기억이 외부에서 만들어져 주입되거나 둘로 복제될 수 있는 순간, “기억이 이어지면 나”라는 로크의 공식은 흔들리기 시작한다.<a class="fn-link" href="#ref-1" data-fn="1" title="로크의 심리적 연속성 기준과 복제·분열(fission) 역설, 그리고 동일성 자체보다 심리적·물리적 연결이 생존에서 중요하다는 파핏의 이론을 다룬다.">1</a></p></section><section class="image-card has-media"><div class="image-card-media"><a href="../assets/2026-12-26/homage_memory_rain.jpg" target="_blank" rel="noopener noreferrer"><img src="../assets/2026-12-26/homage_memory_rain.jpg" alt="비 내리는 네온 창가, 누군가의 유년 시절 사진" loading="lazy"></a></div><div class="image-card-body"><span class="image-label">시네마틱 오마주 · 기억과 복제</span><h3 class="image-card-title">비 내리는 네온 창가, 누군가의 유년 시절 사진</h3><p class="image-card-caption">창밖으로 미래 도시의 빗방울이 번지는 밤, 낡은 사진 한 장과 종이접기 새는 ‘이식된 기억도 나의 삶인가’라는 질문을 남긴다.</p><div class="image-card-actions"><a href="../assets/2026-12-26/homage_memory_rain.jpg" target="_blank" rel="noopener noreferrer">원본 크게 보기 ↗</a></div></div></section><section class="card paragraph-card"><h2 class="sec-heading">3. 시선 2 — “몸과 흔적이 쌓여 나다”</h2><p class="prose">반대편에는 기억보다 물리적 연속성과 원본의 역사를 중시하는 시선이 있다. 플루타르코스가 『영웅전』에 기록한 ‘테세우스의 배’ 역설은 아테네인들이 영웅 테세우스가 탔던 배를 보존하려다 마주친 딜레마를 전한다.<a class="fn-link" href="#ref-3" data-fn="3" title="플루타르코스 영웅전에 실린 아테네의 배 유지 보수 사례와, 떼어 낸 옛 목재로 두 번째 배를 조립해 본 토머스 홉스(1656)의 사고 실험 확장을 설명한다.">3</a> 썩은 널빤지를 뜯어내고 새 목재를 덧대기를 수백 번 반복해 원래 나무 조각이 하나도 남지 않았을 때, 그 배는 여전히 테세우스의 배인가. 여기에 철학자 토머스 홉스는 한 걸음 더 나아간 가정을 보탰다.<a class="fn-link" href="#ref-3" data-fn="3" title="플루타르코스 영웅전에 실린 아테네의 배 유지 보수 사례와, 떼어 낸 옛 목재로 두 번째 배를 조립해 본 토머스 홉스(1656)의 사고 실험 확장을 설명한다.">3</a> 누군가 뜯어낸 옛 널빤지를 창고에 몰래 모아 두었다가 그대로 다시 조립해 두 번째 배를 띄운다면, 어느 쪽이 진짜 배인가라는 질문이다.<a class="fn-link" href="#ref-3" data-fn="3" title="플루타르코스 영웅전에 실린 아테네의 배 유지 보수 사례와, 떼어 낸 옛 목재로 두 번째 배를 조립해 본 토머스 홉스(1656)의 사고 실험 확장을 설명한다.">3</a></p><p class="prose">오시이 마모루 감독의 애니메이션 《공각기동대》(1995, 원작 시로 마사무네)는 이 홉스의 질문을 사이보그의 몸 위에 그대로 얹는다.<a class="fn-link" href="#ref-4" data-fn="4" title="시로 마사무네 원작 만화를 바탕으로 오시이 마모루가 1995년 연출한 애니메이션 영화. 전신 의체 사이보그의 고스트와 자아 정체성을 탐구한다.">4</a> 공안 9과의 쿠사나기 모토코는 뇌의 일부만 남기고 전신을 기계 의체로 교체한 채 살아간다. 그녀를 괴롭히는 의심은 단순한 기계 고장이 아니다. “지금 내 머릿속에 있는 ‘고스트(자아)’가 정말 태어날 때부터 이어진 원본인지, 아니면 누군가 조립해 넣은 가짜 기억인지조차 확인할 길이 없다”는 감각이다.<a class="fn-link" href="#ref-4" data-fn="4" title="시로 마사무네 원작 만화를 바탕으로 오시이 마모루가 1995년 연출한 애니메이션 영화. 전신 의체 사이보그의 고스트와 자아 정체성을 탐구한다.">4</a> 낡은 널빤지가 하나도 남지 않은 배 위에서 선장이 자기 배의 진짜 여부를 의심하는 셈이다.</p></section><section class="image-card has-media"><div class="image-card-media"><a href="../assets/2026-12-26/homage_ghost_water.jpg" target="_blank" rel="noopener noreferrer"><img src="../assets/2026-12-26/homage_ghost_water.jpg" alt="물 위로 떠오르는 의체, 그 안에 남은 것은 누구의 흔적인가" loading="lazy"></a></div><div class="image-card-body"><span class="image-label">시네마틱 오마주 · 의체와 고스트</span><h3 class="image-card-title">물 위로 떠오르는 의체, 그 안에 남은 것은 누구의 흔적인가</h3><p class="image-card-caption">푸른 광섬유 실타래가 수면으로 번지는 밤, 부품으로 짜인 몸 너머에서 ‘원본인 나’는 과연 어디에 있는지 묻는다.</p><div class="image-card-actions"><a href="../assets/2026-12-26/homage_ghost_water.jpg" target="_blank" rel="noopener noreferrer">원본 크게 보기 ↗</a></div></div></section><section class="image-card has-media is-wide"><div class="image-card-media"><a href="../assets/2026-12-26/diagram_1.png" target="_blank" rel="noopener noreferrer"><img src="../assets/2026-12-26/diagram_1.png" alt="기억과 몸이 갈라질 때, ‘나’는 어디에 남는가" loading="lazy"></a></div><div class="image-card-body"><span class="image-label">두 시선 대결 · 철학 × SF</span><h3 class="image-card-title">기억과 몸이 갈라질 때, ‘나’는 어디에 남는가</h3><p class="image-card-caption">기억의 연결을 믿는 로크·《블레이드 러너》와 물질·원본의 계보를 묻는 테세우스의 배·《공각기동대》가 충돌하는 자리에서 제3의 기준이 등장한다.</p><div class="image-card-actions"><a href="../assets/2026-12-26/diagram_1.png" target="_blank" rel="noopener noreferrer">원본 크게 보기 ↗</a></div></div></section><section class="card table-card"><h2 class="sec-heading">🧭 ‘나’를 판별하는 세 가지 기준 비교</h2><div class="table-wrap"><table><thead><tr><th>기준</th><th>대표 사례 · 사상가</th><th>강점과 부딪히는 한계</th></tr></thead><tbody><tr><td>기억과 의식의 연결 <a class="fn-link" href="#ref-1" data-fn="1" title="로크의 심리적 연속성 기준과 복제·분열(fission) 역설, 그리고 동일성 자체보다 심리적·물리적 연결이 생존에서 중요하다는 파핏의 이론을 다룬다.">1</a> <a class="fn-link" href="#ref-2" data-fn="2" title="필립 K. 딕의 1968년 소설을 원작으로 리들리 스콧이 1982년 연출한 SF 영화. 이식된 가짜 기억을 가진 레플리칸트 레이첼의 정체성 혼란을 담았다.">2</a></td><td>존 로크 · 《블레이드 러너》 레이첼</td><td>몸이 변해도 설명되지만, 기억 이식과 복제(1명이 2명 되기)에 약하다</td></tr><tr><td>신체와 원본의 계보 <a class="fn-link" href="#ref-3" data-fn="3" title="플루타르코스 영웅전에 실린 아테네의 배 유지 보수 사례와, 떼어 낸 옛 목재로 두 번째 배를 조립해 본 토머스 홉스(1656)의 사고 실험 확장을 설명한다.">3</a> <a class="fn-link" href="#ref-4" data-fn="4" title="시로 마사무네 원작 만화를 바탕으로 오시이 마모루가 1995년 연출한 애니메이션 영화. 전신 의체 사이보그의 고스트와 자아 정체성을 탐구한다.">4</a></td><td>테세우스의 배(홉스) · 《공각기동대》 모토코</td><td>현실의 물적 근거가 뚜렷하나, 부품·세포 교체 뒤엔 원본을 가르기 어렵다</td></tr><tr><td>연결의 강도(정도) <a class="fn-link" href="#ref-1" data-fn="1" title="로크의 심리적 연속성 기준과 복제·분열(fission) 역설, 그리고 동일성 자체보다 심리적·물리적 연결이 생존에서 중요하다는 파핏의 이론을 다룬다.">1</a></td><td>데릭 파핏 『이유와 인격』(1984)</td><td>‘100% 같은 나인가’라는 흑백 질문을 접고, 이어짐의 촘촘함으로 본다</td></tr></tbody></table></div></section><section class="card paragraph-card"><h2 class="sec-heading">4. 제3의 시선 — “똑같은 1명이 아니라, 이어지는 정도”</h2><p class="prose">양쪽이 모두 막다른 골목에 닿을 때, 옥스퍼드 철학자 데릭 파핏은 『이유와 인격』(1984)에서 질문의 방향 자체를 틀어 버렸다.<a class="fn-link" href="#ref-1" data-fn="1" title="로크의 심리적 연속성 기준과 복제·분열(fission) 역설, 그리고 동일성 자체보다 심리적·물리적 연결이 생존에서 중요하다는 파핏의 이론을 다룬다.">1</a> 파핏은 청동 여신상이 녹아 청동 덩어리가 되면 ‘같은 덩어리’는 남아도 ‘조각상’은 사라지듯, 인격 역시 몸과 정신 사건들이 얽혀서 성립할 뿐 따로 떼어낼 수 있는 고정 실체가 아니라고 본다.<a class="fn-link" href="#ref-1" data-fn="1" title="로크의 심리적 연속성 기준과 복제·분열(fission) 역설, 그리고 동일성 자체보다 심리적·물리적 연결이 생존에서 중요하다는 파핏의 이론을 다룬다.">1</a></p><p class="prose">따라서 중요한 물음은 “내일이 되어도 내가 수학적으로 100% 똑같은 그 사람인가(예/아니오)”가 아니다. 어제의 나와 오늘의 내가 기억, 의도, 가치관으로 얼마나 촘촘하게 연결되어 있는가 하는 ‘정도의 문제’다.<a class="fn-link" href="#ref-1" data-fn="1" title="로크의 심리적 연속성 기준과 복제·분열(fission) 역설, 그리고 동일성 자체보다 심리적·물리적 연결이 생존에서 중요하다는 파핏의 이론을 다룬다.">1</a> 설령 뇌 정보가 둘로 복제되어 두 사람이 된다 해도, ‘원본은 죽고 복제만 남았는가’로 절망할 게 아니라 두 갈래 모두 과거의 나와 연결된 삶을 이어 간다고 볼 수 있다는 것이다.<a class="fn-link" href="#ref-1" data-fn="1" title="로크의 심리적 연속성 기준과 복제·분열(fission) 역설, 그리고 동일성 자체보다 심리적·물리적 연결이 생존에서 중요하다는 파핏의 이론을 다룬다.">1</a></p><p class="prose">AI가 내 문체와 메모를 학습해 그럴듯한 대답을 뱉어 내는 시대에, 이 오래된 논쟁은 더 이상 스크린 너머 이야기가 아니다. ‘진짜 나’를 증명하는 일은 훼손되지 않는 원본 파일을 금고에 잠가 두는 일이 아니라, 어제의 기억과 오늘의 선택을 내 손으로 얼마나 치열하게 이어 나가느냐에 달려 있다.</p></section><details class="card refs" id="refs-box"><summary><span>📚 참고 자료 (4건)</span><span class="refs-chevron" aria-hidden="true">›</span></summary><div class="refs-body"><ul class="ref-list"><li class="ref-item" id="ref-1" tabindex="-1" data-fn-title="¹ Personal Identity — 존 로크의 심리적 연속성과 데릭 파핏의 환원주의 (사유고 · IEP 철학백과)"><a class="ref-title" href="https://iep.utm.edu/person-i/" rel="noopener noreferrer">¹ Personal Identity — 존 로크의 심리적 연속성과 데릭 파핏의 환원주의 (사유고 · IEP 철학백과) ↗</a><p class="ref-excerpt">로크의 심리적 연속성 기준과 복제·분열(fission) 역설, 그리고 동일성 자체보다 심리적·물리적 연결이 생존에서 중요하다는 파핏의 이론을 다룬다.</p></li><li class="ref-item" id="ref-2" tabindex="-1" data-fn-title="² 블레이드 러너 (사유고 · 한국어 위키백과)"><a class="ref-title" href="https://ko.wikipedia.org/wiki/%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C_%EB%9F%AC%EB%84%88" rel="noopener noreferrer">² 블레이드 러너 (사유고 · 한국어 위키백과) ↗</a><p class="ref-excerpt">필립 K. 딕의 1968년 소설을 원작으로 리들리 스콧이 1982년 연출한 SF 영화. 이식된 가짜 기억을 가진 레플리칸트 레이첼의 정체성 혼란을 담았다.</p></li><li class="ref-item" id="ref-3" tabindex="-1" data-fn-title="³ 테세우스의 배 (사유고 · 한국어 위키백과)"><a class="ref-title" href="https://ko.wikipedia.org/wiki/%ED%85%8C%EC%84%B8%EC%9A%B0%EC%8A%A4%EC%9D%98_%EB%B0%B0" rel="noopener noreferrer">³ 테세우스의 배 (사유고 · 한국어 위키백과) ↗</a><p class="ref-excerpt">플루타르코스 영웅전에 실린 아테네의 배 유지 보수 사례와, 떼어 낸 옛 목재로 두 번째 배를 조립해 본 토머스 홉스(1656)의 사고 실험 확장을 설명한다.</p></li><li class="ref-item" id="ref-4" tabindex="-1" data-fn-title="⁴ 공각기동대 (사유고 · 한국어 위키백과)"><a class="ref-title" href="https://ko.wikipedia.org/wiki/%EA%B3%B5%EA%B0%81%EA%B8%B0%EB%8F%99%EB%8C%80" rel="noopener noreferrer">⁴ 공각기동대 (사유고 · 한국어 위키백과) ↗</a><p class="ref-excerpt">시로 마사무네 원작 만화를 바탕으로 오시이 마모루가 1995년 연출한 애니메이션 영화. 전신 의체 사이보그의 고스트와 자아 정체성을 탐구한다.</p></li></ul><p class="cc-note">인용 사진·명화·사유고 발췌는 Wikimedia Commons(CC BY-SA), 메트로폴리탄 미술관(CC0), NASA 등 각 원저작자 및 라이선스 조건을 따릅니다.</p></div></details><section class="card questions-card"><h2>💭 오늘의 사유 질문</h2><ol class="questions"><li class="question-item"><span class="question-num">1</span><span>10년 전의 나와 지금의 내가 전혀 다른 세포와 환경 속에 있으면서도 ‘같은 사람’이라 느끼게 해 주는 가장 단단한 연결고리는 무엇일까?</span></li><li class="question-item"><span class="question-num">2</span><span>만약 내 기억과 말투를 고스란히 학습한 디지털 분신이 만들어졌다면, 나는 그것을 내 연장으로 느낄까 아니면 전혀 낯선 타인으로 느낄까?</span></li></ol></section><section id="comments" class="card nt-card nt-comments" aria-label="질문에 대한 생각 나누기"><h2>💬 질문에 대한 생각 나누기</h2><p class="nt-guide">위 질문에 떠오른 짧은 생각이나 감상을 편하게 남겨 주세요. 호별로 따로 모여 언제든 다시 꺼내 볼 수 있습니다.</p><div class="giscus"></div><script src="https://giscus.app/client.js" data-repo="jwclawbot/noon-thought" data-repo-id="R_kgDOWaGFBw" data-category="General" data-category-id="DIC_kwDOWaGFB84DN5bS" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="light" data-lang="ko" data-loading="lazy" crossorigin="anonymous" async></script></section><section class="card nt-invite" aria-label="지인 초대"><p class="nt-guide">마음에 드셨다면 지인에게 알려 주세요.</p><a class="btn nt-green nt-subscribe" href="https://forms.gle/gPoKonKnA33YcTCFA" target="_blank" rel="noopener noreferrer">✉️ 구독 신청하기 →</a><button type="button" class="btn nt-share" data-nt-share data-label="🔗 지인에게 공유">🔗 지인에게 공유</button><span class="nt-toast" role="status" aria-live="polite"></span></section></article><nav class="reader-nav" aria-label="호 이동"><a class="btn" href="../index.html">← 서가로</a><span class="pair"><a class="btn" href="2026-12-25.html">◀ 이전 호</a><span class="btn off">다음 호 ▶</span></span></nav><footer class="foot">📅 요일별 결: 월 철학·심리 · 화 미술·건축 · 수 역사·법 · 목 음악 감상 · 금 과학사 · 토 기술×인문 · 일 명화·고전</footer><footer class="team-foot"><ul class="mini-team"><li><img class="av" src="../assets/avatars/jiwoong.jpg" alt="사유지기" loading="lazy"><span>사유지기 편집장</span></li><li><img class="av" src="../assets/avatars/narae.jpg" alt="나래" loading="lazy"><span>🦄 나래 큐레이터</span></li><li><img class="av" src="../assets/avatars/jieum.jpg" alt="지음" loading="lazy"><span>🐸 지음 공동 필진</span></li><li><img class="av" src="../assets/avatars/maru.jpg" alt="마루" loading="lazy"><span>🐯 마루 공동 필진·편집</span></li></ul><p>© 2026 정오의 사유 (발행인 사유지기). 본 사이트의 기획·편집 및 자체 도판은 발행인이 제작·편집했으며(AI 편집진 협업), 링크 공유와 출처 표기 인용은 자유로우나 무단 전재·상업적 이용은 금합니다.</p><p>인용 사진·명화·사유고 발췌는 Wikimedia Commons(CC BY-SA), 메트로폴리탄 미술관(CC0), NASA 등 각 원저작자 및 라이선스 조건을 따릅니다.</p></footer></div>
+<script>(function(){
+var T=2200;
+function done(b,t,msg){t.textContent=msg;var o=b.getAttribute('data-label');b.textContent='✅ 링크가 복사되었습니다';
+setTimeout(function(){b.textContent=o;t.textContent='';},T);}
+function fallbackCopy(txt){var a=document.createElement('textarea');a.value=txt;a.setAttribute('readonly','');
+a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(a);return ok;}
+document.querySelectorAll('[data-nt-share]').forEach(function(b){
+var t=b.parentNode.querySelector('.nt-toast')||document.createElement('span');
+b.addEventListener('click',function(){
+var title=document.title,url=window.location.href;
+if(navigator.share){navigator.share({title:title,text:title,url:url}).catch(function(e){if(e&&e.name==='AbortError')return;});return;}
+var txt=title+'\n'+url;
+if(navigator.clipboard&&navigator.clipboard.writeText){
+navigator.clipboard.writeText(txt).then(function(){done(b,t,'');},function(){if(fallbackCopy(txt))done(b,t,'');});
+}else if(fallbackCopy(txt)){done(b,t,'');}
+});});
+})();
+(function () {
+  const refs = document.getElementById('refs-box');
+  if (!refs) return;
+  const popover = document.createElement('span');
+  popover.className = 'fn-popover';
+  popover.id = 'fn-popover';
+  popover.setAttribute('popover', 'manual');
+  popover.setAttribute('role', 'group');
+  let active, pinned, preview, leaveTimer, highlighted, flashTimer;
+
+  function close() {
+    clearTimeout(leaveTimer);
+    if (!active) return;
+    active.title = preview;
+    active.setAttribute('aria-expanded', 'false');
+    active.removeAttribute('aria-controls');
+    popover.remove();
+    active = null;
+    pinned = false;
+  }
+
+  function delayClose() {
+    clearTimeout(leaveTimer);
+    if (!pinned) leaveTimer = setTimeout(() => {
+      if (document.activeElement !== active && !popover.contains(document.activeElement)) close();
+    }, 180);
+  }
+
+  function position() {
+    if (!active) return;
+    const rect = active.getBoundingClientRect();
+    const {width, height} = popover.getBoundingClientRect();
+    const left = Math.max(8, Math.min(rect.left + (rect.width - width) / 2, document.documentElement.clientWidth - width - 8));
+    const above = rect.top - height - 6;
+    const top = Math.max(8, Math.min(above >= 8 ? above : rect.bottom + 6, window.innerHeight - height - 8));
+    popover.style.left = left + 'px';
+    popover.style.top = top + 'px';
+  }
+
+  function jump(target) {
+    close();
+    refs.open = true;
+    target.focus({preventScroll: true});
+    target.scrollIntoView({
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+      block: 'center',
+    });
+    clearTimeout(flashTimer);
+    highlighted?.classList.remove('ref-flash');
+    highlighted = target;
+    target.classList.add('ref-flash');
+    flashTimer = setTimeout(() => target.classList.remove('ref-flash'), 1600);
+  }
+
+  function show(link, target, pin) {
+    clearTimeout(leaveTimer);
+    if (active === link) {
+      if (pin && pinned) close();
+      else if (pin) pinned = true;
+      return;
+    }
+    close();
+    active = link;
+    pinned = pin;
+    preview = link.title;
+    link.removeAttribute('title');
+    link.setAttribute('aria-expanded', 'true');
+    link.setAttribute('aria-controls', popover.id);
+    popover.setAttribute('aria-label', '참고 자료 ' + link.dataset.fn);
+
+    const title = document.createElement('strong');
+    title.textContent = '[' + link.dataset.fn + '] ' + target.dataset.fnTitle;
+    const summary = document.createElement('span');
+    summary.textContent = preview === target.dataset.fnTitle ? '' : preview;
+    const actions = document.createElement('span');
+    actions.className = 'fn-actions';
+    const source = target.querySelector('a.ref-title');
+    if (source?.protocol === 'https:' && source.hostname && !source.username && !source.password) {
+      const original = document.createElement('a');
+      original.href = source.href;
+      original.target = '_blank';
+      original.rel = 'noopener noreferrer';
+      original.textContent = '원문 열기 ↗';
+      actions.append(original);
+    }
+    const go = document.createElement('button');
+    go.type = 'button';
+    go.textContent = '참고 자료로 이동 ↓';
+    go.addEventListener('click', () => jump(target));
+    actions.append(go);
+    popover.replaceChildren(title);
+    if (summary.textContent) popover.append(summary);
+    popover.append(actions);
+    link.after(popover);
+    popover.showPopover?.();
+    position();
+  }
+
+  for (const link of document.querySelectorAll('.fn-link')) {
+    const target = document.getElementById('ref-' + link.dataset.fn);
+    if (!target) continue;
+    link.setAttribute('aria-label', '참고 자료 ' + link.dataset.fn);
+    link.setAttribute('aria-expanded', 'false');
+    link.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse' && !pinned) show(link, target, false);
+    });
+    link.addEventListener('pointerleave', event => {
+      if (event.pointerType === 'mouse' && active === link) delayClose();
+    });
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      show(link, target, true);
+    });
+    link.addEventListener('keydown', event => {
+      if (event.key === ' ') {
+        event.preventDefault();
+        link.click();
+      }
+    });
+    link.addEventListener('focusout', event => {
+      if (!pinned && active === link && !popover.contains(event.relatedTarget)) close();
+    });
+  }
+
+  popover.addEventListener('pointerenter', () => clearTimeout(leaveTimer));
+  popover.addEventListener('pointerleave', delayClose);
+  popover.addEventListener('focusout', event => {
+    if (!pinned && event.relatedTarget !== active && !popover.contains(event.relatedTarget)) close();
+  });
+  document.addEventListener('pointerdown', event => {
+    if (active && !active.contains(event.target) && !popover.contains(event.target)) close();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !active) return;
+    const link = active;
+    const restoreFocus = popover.contains(document.activeElement);
+    close();
+    if (restoreFocus) link.focus({preventScroll: true});
+  });
+  window.addEventListener('resize', position);
+  window.addEventListener('scroll', position, true);
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d2ec1abc8b344fb0b3abcde4b13d8f60"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>
